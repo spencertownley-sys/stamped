@@ -1,26 +1,196 @@
 @import "tailwindcss";
 
+/* Stamped design tokens: passport paper, document ink and four stamp inks.
+   See docs/design-system.md. */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --paper: #f6f1e6;
+  --paper-2: #ece4d2;
+  --card: #fffdf8;
+  --ink: #1a2238;
+  --ink-2: #4a5268;
+  --line: #d8cfbb;
+  --land: #e2d9c4;
+  --land-line: #c4b89c;
+  --sea: #f6f1e6;
+  --visited: #c4372c;
+  --lived: #1f5f45;
+  --want: #2457a6;
+  --violet: #6a3d9a;
+  --gold: #b98a1b;
+  --focus: #f2b705;
+  --cover: #5b1a24;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --paper: #12151f;
+    --paper-2: #1a1f2c;
+    --card: #1d2232;
+    --ink: #efe8d8;
+    --ink-2: #a8aec0;
+    --line: #2e3548;
+    --land: #2a3042;
+    --land-line: #3b4259;
+    --sea: #12151f;
+    --visited: #ef5b4c;
+    --lived: #3fae7f;
+    --want: #6b9ae8;
+    --violet: #a57be0;
+    --gold: #d9ab3c;
+    --cover: #3a1118;
   }
 }
 
+@theme inline {
+  --color-paper: var(--paper);
+  --color-paper-2: var(--paper-2);
+  --color-card: var(--card);
+  --color-ink: var(--ink);
+  --color-ink-2: var(--ink-2);
+  --color-line: var(--line);
+  --color-land: var(--land);
+  --color-visited: var(--visited);
+  --color-lived: var(--lived);
+  --color-want: var(--want);
+  --color-violet: var(--violet);
+  --color-gold: var(--gold);
+  --color-cover: var(--cover);
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+  --font-display: var(--font-barlow), "Arial Narrow", sans-serif;
+  --font-stamp: var(--font-courier), "Courier New", monospace;
+}
+
+@layer base {
+  * {
+    min-width: 0;
+  }
+}
+
+html {
+  color-scheme: light dark;
+}
+
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.5;
+  overflow-x: clip;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-display);
+  letter-spacing: -0.01em;
+  line-height: 1.05;
+}
+
+:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+
+@layer components {
+/* Faint guilloche lines like a passport page. */
+.guilloche {
+  background-image:
+    repeating-radial-gradient(circle at 20% 30%, transparent 0 22px, color-mix(in oklab, var(--want) 7%, transparent) 22px 23px),
+    repeating-linear-gradient(0deg, transparent 0 31px, color-mix(in oklab, var(--ink) 5%, transparent) 31px 32px);
+}
+
+.paper-card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  min-height: 44px;
+  padding: 0 1rem;
+  border-radius: 10px;
+  font-weight: 600;
+  border: 1.5px solid var(--ink);
+  background: transparent;
+  color: var(--ink);
+  transition: background 0.15s, color 0.15s;
+  cursor: pointer;
+}
+.btn:hover {
+  background: color-mix(in oklab, var(--ink) 8%, transparent);
+}
+.btn-primary {
+  background: var(--visited);
+  border-color: var(--visited);
+  color: #fff;
+}
+.btn-primary:hover {
+  background: color-mix(in oklab, var(--visited) 85%, black);
+}
+.btn-quiet {
+  border-color: var(--line);
+}
+
+.field {
+  width: 100%;
+  min-height: 44px;
+  font-size: 16px;
+  padding: 0.5rem 0.75rem;
+  border-radius: 10px;
+  border: 1.5px solid var(--line);
+  background: var(--card);
+  color: var(--ink);
+}
+
+.label {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--ink-2);
+}
+
+.stamp-text {
+  font-family: var(--font-stamp);
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+.tnum {
+  font-variant-numeric: tabular-nums;
+}
+
+}
+
+@keyframes thud {
+  from {
+    transform: scale(1.5) rotate(var(--r, 0deg));
+    opacity: 0;
+  }
+  to {
+    transform: scale(1) rotate(var(--r, 0deg));
+    opacity: 1;
+  }
+}
+.thud {
+  animation: thud 0.3s ease-out;
+}
+@media (prefers-reduced-motion: reduce) {
+  .thud {
+    animation: none;
+  }
+  * {
+    scroll-behavior: auto !important;
+  }
+}
+
+.sr-only-focusable:not(:focus) {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
 }

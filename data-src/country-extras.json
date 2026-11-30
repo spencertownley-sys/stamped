@@ -1,0 +1,2726 @@
+{
+ "ABW": {
+  "rarity": 3
+ },
+ "AFG": {
+  "rarity": 5,
+  "dish": "Kabuli pulao",
+  "dishNote": "Steamed rice with lamb, carrots and raisins, often topped with nuts.",
+  "bestMonths": [
+   4,
+   5,
+   9,
+   10
+  ],
+  "fact": "The giant Buddhas of Bamiyan were carved into a cliff face in Afghanistan's Bamiyan Valley around the 6th century."
+ },
+ "AGO": {
+  "rarity": 4,
+  "dish": "Moamba de galinha",
+  "dishNote": "Chicken stew cooked with palm oil, okra and garlic.",
+  "bestMonths": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "fact": "Angola's Namib Desert is home to the welwitschia, a plant that can live for over a thousand years."
+ },
+ "AIA": {
+  "rarity": 5
+ },
+ "ALA": {
+  "rarity": 4
+ },
+ "ALB": {
+  "rarity": 2,
+  "dish": "Tavë kosi",
+  "dishNote": "Baked lamb and rice in a tangy yogurt and egg custard.",
+  "bestMonths": [
+   5,
+   6,
+   9,
+   10
+  ],
+  "fact": "Albania's coastline runs along both the Adriatic and Ionian seas."
+ },
+ "AND": {
+  "rarity": 3,
+  "dish": "Escudella",
+  "dishNote": "A hearty stew of meats, vegetables, pasta and beans.",
+  "bestMonths": [
+   1,
+   2,
+   3,
+   6,
+   7,
+   8,
+   9
+  ],
+  "fact": "Andorra la Vella is the highest capital city in Europe, at about 1,023 metres above sea level."
+ },
+ "ARE": {
+  "rarity": 1,
+  "dish": "Al harees",
+  "dishNote": "Slow-cooked wheat and meat beaten into a smooth porridge.",
+  "bestMonths": [
+   1,
+   2,
+   3,
+   11,
+   12
+  ],
+  "fact": "The United Arab Emirates is a federation of seven emirates, including Abu Dhabi, Dubai and Sharjah."
+ },
+ "ARG": {
+  "rarity": 2,
+  "dish": "Asado",
+  "dishNote": "A traditional barbecue of beef and other meats grilled over wood or charcoal.",
+  "bestMonths": [
+   3,
+   4,
+   5,
+   10,
+   11
+  ],
+  "fact": "Aconcagua in Argentina is the highest mountain outside Asia, at about 6,960 metres."
+ },
+ "ARM": {
+  "rarity": 3,
+  "dish": "Khorovats",
+  "dishNote": "Marinated meat and vegetables grilled on skewers over embers.",
+  "bestMonths": [
+   5,
+   6,
+   9,
+   10
+  ],
+  "fact": "Armenia was the first country to adopt Christianity as its state religion, traditionally dated to 301 AD."
+ },
+ "ASM": {
+  "rarity": 5
+ },
+ "ATA": {
+  "rarity": 5
+ },
+ "ATF": {
+  "rarity": 5
+ },
+ "ATG": {
+  "rarity": 4,
+  "dish": "Fungie and pepperpot",
+  "dishNote": "Cornmeal dumpling served with a thick vegetable and meat stew.",
+  "bestMonths": [
+   1,
+   2,
+   3,
+   4,
+   12
+  ],
+  "fact": "Antigua is often said to have 365 beaches, one for every day of the year."
+ },
+ "AUS": {
+  "rarity": 2,
+  "dish": "Meat pie",
+  "dishNote": "A hand-sized pastry pie filled with minced meat and gravy.",
+  "bestMonths": [
+   3,
+   4,
+   5,
+   9,
+   10,
+   11
+  ],
+  "fact": "The Great Barrier Reef off Queensland is the world's largest coral reef system."
+ },
+ "AUT": {
+  "rarity": 1,
+  "dish": "Wiener schnitzel",
+  "dishNote": "A thin breaded and fried veal cutlet, served with lemon.",
+  "bestMonths": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   12
+  ],
+  "fact": "Vienna's Schönbrunn Zoo, founded in 1752, is the oldest continuously operating zoo in the world."
+ },
+ "AZE": {
+  "rarity": 3,
+  "dish": "Dolma",
+  "dishNote": "Vine leaves or vegetables stuffed with spiced minced meat and rice.",
+  "bestMonths": [
+   4,
+   5,
+   6,
+   9,
+   10
+  ],
+  "fact": "At Yanar Dag near Baku, natural gas seeping from a hillside has burned continuously for decades."
+ },
+ "BDI": {
+  "rarity": 4,
+  "dish": "Ndagala",
+  "dishNote": "Small fried fish from Lake Tanganyika, often served with beans or plantains.",
+  "bestMonths": [
+   6,
+   7,
+   8,
+   9
+  ],
+  "fact": "Lake Tanganyika, on Burundi's western border, is the second-deepest lake in the world."
+ },
+ "BEL": {
+  "rarity": 2,
+  "dish": "Moules-frites",
+  "dishNote": "Steamed mussels served with a side of fries.",
+  "bestMonths": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "fact": "Brussels' Grand-Place is ringed by ornate guildhalls and is a UNESCO World Heritage Site."
+ },
+ "BEN": {
+  "rarity": 4,
+  "dish": "Amiwo",
+  "dishNote": "Corn dough cooked in a spiced tomato broth, usually served with chicken.",
+  "bestMonths": [
+   1,
+   2,
+   11,
+   12
+  ],
+  "fact": "The royal palaces of Abomey, seat of the former Kingdom of Dahomey, are a UNESCO World Heritage Site."
+ },
+ "BES": {
+  "rarity": 4
+ },
+ "BFA": {
+  "rarity": 4,
+  "dish": "Riz gras",
+  "dishNote": "Rice cooked in a rich tomato sauce with meat and vegetables.",
+  "bestMonths": [
+   1,
+   2,
+   11,
+   12
+  ],
+  "fact": "Ouagadougou hosts FESPACO, the largest film festival in Africa."
+ },
+ "BGD": {
+  "rarity": 4,
+  "dish": "Shorshe ilish",
+  "dishNote": "Hilsa fish cooked in a pungent mustard sauce.",
+  "bestMonths": [
+   1,
+   2,
+   11,
+   12
+  ],
+  "fact": "The Sundarbans, shared with India, is the largest mangrove forest in the world and home to Bengal tigers."
+ },
+ "BGR": {
+  "rarity": 2,
+  "dish": "Shopska salad",
+  "dishNote": "Chopped tomatoes, cucumbers, peppers and onion topped with grated white cheese.",
+  "bestMonths": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "fact": "Bulgaria's Rose Valley produces a large share of the world's rose oil, used in perfumes."
+ },
+ "BHR": {
+  "rarity": 2,
+  "dish": "Machboos",
+  "dishNote": "Spiced rice cooked with chicken, lamb or fish.",
+  "bestMonths": [
+   1,
+   2,
+   3,
+   11,
+   12
+  ],
+  "fact": "Bahrain is an island nation of more than 30 natural islands, linked to Saudi Arabia by a 25 km causeway."
+ },
+ "BHS": {
+  "rarity": 3,
+  "dish": "Conch fritters",
+  "dishNote": "Deep-fried balls of batter mixed with chopped conch and peppers.",
+  "bestMonths": [
+   1,
+   2,
+   3,
+   4,
+   12
+  ],
+  "fact": "The Bahamas is made up of around 700 islands and cays spread across the Atlantic."
+ },
+ "BIH": {
+  "rarity": 3,
+  "dish": "Ćevapi",
+  "dishNote": "Small grilled minced-meat sausages served in flatbread with onions.",
+  "bestMonths": [
+   5,
+   6,
+   9,
+   10
+  ],
+  "fact": "Mostar's Stari Most, a 16th-century Ottoman bridge, was rebuilt in 2004 and is a UNESCO World Heritage Site."
+ },
+ "BLM": {
+  "rarity": 4
+ },
+ "BLR": {
+  "rarity": 3,
+  "dish": "Draniki",
+  "dishNote": "Crispy potato pancakes, often served with sour cream.",
+  "bestMonths": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "fact": "Belovezhskaya Pushcha, shared with Poland, is a remnant of Europe's primeval forest and home to wild bison."
+ },
+ "BLZ": {
+  "rarity": 4,
+  "dish": "Rice and beans",
+  "dishNote": "Rice and red beans cooked in coconut milk, often served with stewed chicken.",
+  "bestMonths": [
+   1,
+   2,
+   3,
+   4,
+   12
+  ],
+  "fact": "Belize's Great Blue Hole is a giant marine sinkhole over 300 metres wide."
+ },
+ "BMU": {
+  "rarity": 4
+ },
+ "BOL": {
+  "rarity": 3,
+  "dish": "Salteña",
+  "dishNote": "A baked pastry filled with a juicy stew of meat, potatoes and spices.",
+  "bestMonths": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "fact": "Salar de Uyuni in Bolivia is the world's largest salt flat, covering over 10,000 square kilometres."
+ },
+ "BRA": {
+  "rarity": 2,
+  "dish": "Feijoada",
+  "dishNote": "A rich black bean stew with pork and beef, served with rice and orange slices.",
+  "bestMonths": [
+   4,
+   5,
+   6,
+   8,
+   9,
+   10
+  ],
+  "fact": "The Amazon River carries more water than any other river in the world."
+ },
+ "BRB": {
+  "rarity": 4,
+  "dish": "Cou-cou and flying fish",
+  "dishNote": "Cornmeal and okra porridge served with steamed flying fish.",
+  "bestMonths": [
+   1,
+   2,
+   3,
+   4,
+   12
+  ],
+  "fact": "Barbados is the easternmost island of the Caribbean."
+ },
+ "BRN": {
+  "rarity": 4,
+  "dish": "Ambuyat",
+  "dishNote": "A sticky sago starch eaten by twirling it on bamboo forks and dipping in sauce.",
+  "bestMonths": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "fact": "Kampong Ayer in Bandar Seri Begawan is a centuries-old water village built on stilts over the Brunei River."
+ },
+ "BTN": {
+  "rarity": 4,
+  "dish": "Ema datshi",
+  "dishNote": "A spicy stew of chilli peppers and cheese, eaten with red rice.",
+  "bestMonths": [
+   3,
+   4,
+   5,
+   10,
+   11
+  ],
+  "fact": "Paro Taktsang, the Tiger's Nest monastery, clings to a cliff about 900 metres above the Paro Valley."
+ },
+ "BVT": {
+  "rarity": 5
+ },
+ "BWA": {
+  "rarity": 3,
+  "dish": "Seswaa",
+  "dishNote": "Beef or goat boiled and pounded until tender, served with maize porridge.",
+  "bestMonths": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "fact": "The Okavango Delta in Botswana is one of the world's largest inland deltas, flooding parts of the Kalahari each year."
+ },
+ "CAF": {
+  "rarity": 5,
+  "dish": "Ngunza",
+  "dishNote": "Cassava leaves stewed with peanut paste and fish or meat.",
+  "bestMonths": [
+   1,
+   2,
+   3,
+   11,
+   12
+  ],
+  "fact": "Dzanga-Sangha reserve in the Central African Republic is known for its forest elephants and lowland gorillas."
+ },
+ "CAN": {
+  "rarity": 1,
+  "dish": "Poutine",
+  "dishNote": "Fries topped with cheese curds and hot gravy.",
+  "bestMonths": [
+   6,
+   7,
+   8,
+   9
+  ],
+  "fact": "Canada has the longest coastline of any country in the world."
+ },
+ "CCK": {
+  "rarity": 5
+ },
+ "CHE": {
+  "rarity": 2,
+  "dish": "Cheese fondue",
+  "dishNote": "Melted cheese and wine in a shared pot, eaten by dipping in bread.",
+  "bestMonths": [
+   1,
+   2,
+   6,
+   7,
+   8,
+   9
+  ],
+  "fact": "Switzerland has four national languages: German, French, Italian and Romansh."
+ },
+ "CHL": {
+  "rarity": 3,
+  "dish": "Pastel de choclo",
+  "dishNote": "A baked casserole of minced meat topped with sweet corn paste.",
+  "bestMonths": [
+   1,
+   2,
+   3,
+   4,
+   10,
+   11,
+   12
+  ],
+  "fact": "Chile's Atacama Desert is one of the driest non-polar places on Earth."
+ },
+ "CHN": {
+  "rarity": 1,
+  "dish": "Peking duck",
+  "dishNote": "Roast duck with crisp skin, served sliced with thin pancakes and sweet sauce.",
+  "bestMonths": [
+   4,
+   5,
+   9,
+   10
+  ],
+  "fact": "The Great Wall of China, with all its branches, stretches more than 20,000 kilometres."
+ },
+ "CIV": {
+  "rarity": 3,
+  "dish": "Attiéké with grilled fish",
+  "dishNote": "Fermented grated cassava, similar to couscous, served with grilled fish.",
+  "bestMonths": [
+   1,
+   2,
+   11,
+   12
+  ],
+  "fact": "Côte d'Ivoire is the world's largest producer of cocoa beans."
+ },
+ "CMR": {
+  "rarity": 3,
+  "dish": "Ndolé",
+  "dishNote": "A stew of bitter leaves, peanuts and meat or shrimp.",
+  "bestMonths": [
+   1,
+   2,
+   11,
+   12
+  ],
+  "fact": "Cameroon is often called \"Africa in miniature\" for its variety of landscapes and cultures."
+ },
+ "COD": {
+  "rarity": 4,
+  "dish": "Moambe chicken",
+  "dishNote": "Chicken cooked in a sauce made from palm nut pulp.",
+  "bestMonths": [
+   6,
+   7,
+   8,
+   9
+  ],
+  "fact": "The Congo River is the deepest river in the world, with depths of over 200 metres."
+ },
+ "COG": {
+  "rarity": 4,
+  "dish": "Saka-saka",
+  "dishNote": "Pounded cassava leaves cooked with palm oil and fish or peanuts.",
+  "bestMonths": [
+   6,
+   7,
+   8,
+   9
+  ],
+  "fact": "Brazzaville and Kinshasa sit on opposite banks of the Congo River, among the closest capital cities in the world."
+ },
+ "COK": {
+  "rarity": 4
+ },
+ "COL": {
+  "rarity": 3,
+  "dish": "Bandeja paisa",
+  "dishNote": "A platter of beans, rice, minced meat, chorizo, fried egg, plantain and avocado.",
+  "bestMonths": [
+   1,
+   2,
+   3,
+   7,
+   8,
+   12
+  ],
+  "fact": "Colombia is the only South American country with coastlines on both the Pacific and the Caribbean."
+ },
+ "COM": {
+  "rarity": 5,
+  "dish": "Langouste à la vanille",
+  "dishNote": "Lobster cooked in a vanilla cream sauce.",
+  "bestMonths": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "fact": "The waters around the Comoros are home to the coelacanth, an ancient fish once thought to be long extinct."
+ },
+ "CPV": {
+  "rarity": 4,
+  "dish": "Cachupa",
+  "dishNote": "A slow-cooked stew of hominy corn, beans and meat or fish.",
+  "bestMonths": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   11,
+   12
+  ],
+  "fact": "Pico do Fogo, an active volcano on Fogo island, is the highest point in Cape Verde."
+ },
+ "CRI": {
+  "rarity": 3,
+  "dish": "Gallo pinto",
+  "dishNote": "Rice and black beans fried together, a classic breakfast.",
+  "bestMonths": [
+   1,
+   2,
+   3,
+   4,
+   12
+  ],
+  "fact": "Costa Rica is home to roughly 5 percent of the world's known species despite its small size."
+ },
+ "CUB": {
+  "rarity": 3,
+  "dish": "Ropa vieja",
+  "dishNote": "Shredded beef stewed in tomato sauce with peppers and onions.",
+  "bestMonths": [
+   1,
+   2,
+   3,
+   4,
+   12
+  ],
+  "fact": "Cuba is the largest island in the Caribbean."
+ },
+ "CUW": {
+  "rarity": 4
+ },
+ "CXR": {
+  "rarity": 5
+ },
+ "CYM": {
+  "rarity": 4
+ },
+ "CYP": {
+  "rarity": 3,
+  "dish": "Halloumi",
+  "dishNote": "A firm brined cheese, usually served grilled or fried.",
+  "bestMonths": [
+   4,
+   5,
+   6,
+   9,
+   10
+  ],
+  "fact": "According to Greek myth, Aphrodite was born from the sea foam near Paphos on Cyprus."
+ },
+ "CZE": {
+  "rarity": 2,
+  "dish": "Svíčková",
+  "dishNote": "Marinated beef sirloin in a creamy vegetable sauce with bread dumplings.",
+  "bestMonths": [
+   4,
+   5,
+   6,
+   9,
+   10,
+   12
+  ],
+  "fact": "Prague's astronomical clock, first installed in 1410, is the oldest astronomical clock still in operation."
+ },
+ "DEU": {
+  "rarity": 1,
+  "dish": "Bratwurst",
+  "dishNote": "A grilled pork sausage, usually served with mustard and bread.",
+  "bestMonths": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   12
+  ],
+  "fact": "Cologne Cathedral took more than 600 years to complete, from 1248 to 1880."
+ },
+ "DJI": {
+  "rarity": 5,
+  "dish": "Skoudehkaris",
+  "dishNote": "Spiced rice and lamb flavoured with cardamom and tomato.",
+  "bestMonths": [
+   1,
+   2,
+   11,
+   12
+  ],
+  "fact": "Lake Assal in Djibouti is the lowest point in Africa, about 155 metres below sea level."
+ },
+ "DMA": {
+  "rarity": 5,
+  "dish": "Callaloo soup",
+  "dishNote": "A thick soup of leafy greens, coconut milk and spices.",
+  "bestMonths": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "fact": "Dominica is known as the Nature Island for its rainforests, waterfalls and volcanic hot springs."
+ },
+ "DNK": {
+  "rarity": 2,
+  "dish": "Smørrebrød",
+  "dishNote": "Open-faced rye bread sandwiches with toppings like herring or roast beef.",
+  "bestMonths": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "fact": "LEGO bricks were invented in Billund, Denmark, where the company is still based."
+ },
+ "DOM": {
+  "rarity": 2,
+  "dish": "La bandera",
+  "dishNote": "Rice, red beans and stewed meat, named after the national flag.",
+  "bestMonths": [
+   1,
+   2,
+   3,
+   4,
+   12
+  ],
+  "fact": "Santo Domingo is home to the oldest cathedral in the Americas, completed in 1541."
+ },
+ "DZA": {
+  "rarity": 3,
+  "dish": "Couscous",
+  "dishNote": "Steamed semolina grains served with vegetables and meat in broth.",
+  "bestMonths": [
+   3,
+   4,
+   5,
+   10,
+   11
+  ],
+  "fact": "Algeria is the largest country in Africa by area."
+ },
+ "ECU": {
+  "rarity": 3,
+  "dish": "Encebollado",
+  "dishNote": "A fish and cassava soup topped with pickled red onions.",
+  "bestMonths": [
+   1,
+   6,
+   7,
+   8,
+   9,
+   12
+  ],
+  "fact": "Ecuador's Galápagos Islands inspired Charles Darwin's thinking on natural selection."
+ },
+ "EGY": {
+  "rarity": 2,
+  "dish": "Koshari",
+  "dishNote": "Rice, lentils and pasta topped with spiced tomato sauce and crispy onions.",
+  "bestMonths": [
+   1,
+   2,
+   3,
+   4,
+   10,
+   11,
+   12
+  ],
+  "fact": "The Great Pyramid of Giza is the only one of the Seven Wonders of the Ancient World still standing."
+ },
+ "ERI": {
+  "rarity": 4,
+  "dish": "Zigni",
+  "dishNote": "A spicy berbere-spiced meat stew served on injera flatbread.",
+  "bestMonths": [
+   1,
+   2,
+   3,
+   10,
+   11,
+   12
+  ],
+  "fact": "Asmara's early 20th-century modernist architecture earned the city UNESCO World Heritage status in 2017."
+ },
+ "ESH": {
+  "rarity": 5
+ },
+ "ESP": {
+  "rarity": 1,
+  "dish": "Paella",
+  "dishNote": "Saffron rice cooked in a wide pan with seafood, chicken or rabbit.",
+  "bestMonths": [
+   4,
+   5,
+   6,
+   9,
+   10
+  ],
+  "fact": "Madrid's Sobrino de Botín, founded in 1725, is recognised as the world's oldest continuously operating restaurant."
+ },
+ "EST": {
+  "rarity": 3,
+  "dish": "Mulgipuder",
+  "dishNote": "A thick porridge of potatoes and barley, often topped with fried pork and onion.",
+  "bestMonths": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "fact": "Tallinn's Old Town is one of the best-preserved medieval city centres in Europe."
+ },
+ "ETH": {
+  "rarity": 4,
+  "dish": "Doro wat",
+  "dishNote": "A spicy chicken stew with hard-boiled eggs, served on injera.",
+  "bestMonths": [
+   1,
+   2,
+   3,
+   10,
+   11,
+   12
+  ],
+  "fact": "Lalibela's churches were carved out of solid rock in the 12th and 13th centuries."
+ },
+ "FIN": {
+  "rarity": 3,
+  "dish": "Karjalanpiirakka",
+  "dishNote": "Thin rye pastries filled with rice porridge, topped with egg butter.",
+  "bestMonths": [
+   2,
+   3,
+   6,
+   7,
+   8,
+   12
+  ],
+  "fact": "Finland has roughly 188,000 lakes, earning it the nickname \"land of a thousand lakes\"."
+ },
+ "FJI": {
+  "rarity": 4,
+  "dish": "Kokoda",
+  "dishNote": "Raw fish marinated in citrus juice and mixed with coconut cream.",
+  "bestMonths": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "fact": "Fiji is made up of more than 300 islands, about a third of which are inhabited."
+ },
+ "FLK": {
+  "rarity": 5
+ },
+ "FRA": {
+  "rarity": 1,
+  "dish": "Coq au vin",
+  "dishNote": "Chicken braised in red wine with mushrooms and lardons.",
+  "bestMonths": [
+   4,
+   5,
+   6,
+   9,
+   10
+  ],
+  "fact": "France has more time zones than any other country, thanks to its overseas territories."
+ },
+ "FRO": {
+  "rarity": 4
+ },
+ "FSM": {
+  "rarity": 5,
+  "dish": "Breadfruit with fish",
+  "dishNote": "Breadfruit cooked in coconut milk and served with fresh reef fish.",
+  "bestMonths": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "fact": "Nan Madol, off Pohnpei, is a ruined city of stone built on artificial islets in a coral lagoon."
+ },
+ "GAB": {
+  "rarity": 4,
+  "dish": "Poulet nyembwe",
+  "dishNote": "Chicken cooked in a sauce of palm nut butter.",
+  "bestMonths": [
+   6,
+   7,
+   8,
+   9
+  ],
+  "fact": "Gabon's Loango National Park is famed for elephants and hippos wandering along Atlantic beaches."
+ },
+ "GBR": {
+  "rarity": 1,
+  "dish": "Fish and chips",
+  "dishNote": "Battered fried fish served with thick-cut chips.",
+  "bestMonths": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "fact": "Stonehenge in Wiltshire was built in stages, beginning roughly 5,000 years ago."
+ },
+ "GEO": {
+  "rarity": 2,
+  "dish": "Khachapuri",
+  "dishNote": "Boat-shaped cheese bread, often topped with an egg and butter.",
+  "bestMonths": [
+   5,
+   6,
+   9,
+   10
+  ],
+  "fact": "Georgia is one of the oldest wine-making regions, with evidence of winemaking from about 8,000 years ago."
+ },
+ "GGY": {
+  "rarity": 4
+ },
+ "GHA": {
+  "rarity": 3,
+  "dish": "Banku and tilapia",
+  "dishNote": "Fermented corn and cassava dough served with grilled tilapia and pepper sauce.",
+  "bestMonths": [
+   1,
+   2,
+   3,
+   11,
+   12
+  ],
+  "fact": "Lake Volta in Ghana is one of the world's largest artificial lakes by surface area."
+ },
+ "GIB": {
+  "rarity": 3
+ },
+ "GIN": {
+  "rarity": 4,
+  "dish": "Sauce arachide",
+  "dishNote": "A peanut stew with meat, served over rice.",
+  "bestMonths": [
+   1,
+   2,
+   3,
+   11,
+   12
+  ],
+  "fact": "Guinea's highlands are the source of three great West African rivers: the Niger, the Senegal and the Gambia."
+ },
+ "GLP": {
+  "rarity": 4
+ },
+ "GMB": {
+  "rarity": 4,
+  "dish": "Domoda",
+  "dishNote": "A peanut stew with meat or fish and vegetables, served with rice.",
+  "bestMonths": [
+   1,
+   2,
+   3,
+   4,
+   11,
+   12
+  ],
+  "fact": "The Gambia is the smallest country on mainland Africa."
+ },
+ "GNB": {
+  "rarity": 5,
+  "dish": "Caldo de mancarra",
+  "dishNote": "A peanut stew with chicken or fish, served over rice.",
+  "bestMonths": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   12
+  ],
+  "fact": "Guinea-Bissau's Bijagós Archipelago has about 88 islands and is a UNESCO biosphere reserve."
+ },
+ "GNQ": {
+  "rarity": 5,
+  "dish": "Pepper soup",
+  "dishNote": "A spicy broth of fish or meat with hot peppers and herbs.",
+  "bestMonths": [
+   1,
+   2,
+   6,
+   7,
+   8,
+   12
+  ],
+  "fact": "Equatorial Guinea is the only African country with Spanish as an official language."
+ },
+ "GRC": {
+  "rarity": 1,
+  "dish": "Moussaka",
+  "dishNote": "Layers of aubergine, spiced minced meat and béchamel, baked until golden.",
+  "bestMonths": [
+   4,
+   5,
+   6,
+   9,
+   10
+  ],
+  "fact": "Greece has about 6,000 islands and islets, but only around 200 of them are inhabited."
+ },
+ "GRD": {
+  "rarity": 4,
+  "dish": "Oil down",
+  "dishNote": "A one-pot stew of breadfruit, salted meat and vegetables in coconut milk.",
+  "bestMonths": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "fact": "Grenada is nicknamed the Spice Isle and is one of the world's leading producers of nutmeg."
+ },
+ "GRL": {
+  "rarity": 5
+ },
+ "GTM": {
+  "rarity": 3,
+  "dish": "Pepián",
+  "dishNote": "A thick, spiced stew of chicken or beef with roasted seeds and chillies.",
+  "bestMonths": [
+   1,
+   2,
+   3,
+   4,
+   11,
+   12
+  ],
+  "fact": "Tikal in Guatemala's rainforest was one of the largest cities of the ancient Maya."
+ },
+ "GUF": {
+  "rarity": 4
+ },
+ "GUM": {
+  "rarity": 3
+ },
+ "GUY": {
+  "rarity": 4,
+  "dish": "Pepperpot",
+  "dishNote": "A dark meat stew flavoured with cassareep, cinnamon and hot peppers.",
+  "bestMonths": [
+   2,
+   3,
+   9,
+   10,
+   11
+  ],
+  "fact": "Kaieteur Falls in Guyana has a single drop of about 226 metres and is among the world's most powerful waterfalls."
+ },
+ "HKG": {
+  "rarity": 1
+ },
+ "HMD": {
+  "rarity": 5
+ },
+ "HND": {
+  "rarity": 4,
+  "dish": "Baleada",
+  "dishNote": "A thick flour tortilla folded over refried beans, cheese and cream.",
+  "bestMonths": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "fact": "Copán in western Honduras is famous for its intricately carved Maya stelae and hieroglyphic stairway."
+ },
+ "HRV": {
+  "rarity": 2,
+  "dish": "Peka",
+  "dishNote": "Meat or octopus slow-baked with vegetables under a bell-shaped iron lid.",
+  "bestMonths": [
+   5,
+   6,
+   9,
+   10
+  ],
+  "fact": "Croatia has more than 1,000 islands along its Adriatic coast."
+ },
+ "HTI": {
+  "rarity": 4,
+  "dish": "Griot",
+  "dishNote": "Marinated pork that is braised and then fried until crisp.",
+  "bestMonths": [
+   1,
+   2,
+   3,
+   12
+  ],
+  "fact": "Haiti's Citadelle Laferrière, built in the early 1800s, is the largest fortress in the Americas."
+ },
+ "HUN": {
+  "rarity": 2,
+  "dish": "Goulash",
+  "dishNote": "A paprika-spiced beef and vegetable soup or stew.",
+  "bestMonths": [
+   4,
+   5,
+   6,
+   9,
+   10
+  ],
+  "fact": "Budapest sits on more than 100 thermal springs, which feed its famous bathhouses."
+ },
+ "IDN": {
+  "rarity": 2,
+  "dish": "Nasi goreng",
+  "dishNote": "Fried rice seasoned with sweet soy sauce, often topped with a fried egg.",
+  "bestMonths": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "fact": "Indonesia is the world's largest archipelagic country, with over 17,000 islands."
+ },
+ "IMN": {
+  "rarity": 4
+ },
+ "IND": {
+  "rarity": 2,
+  "dish": "Biryani",
+  "dishNote": "Fragrant rice layered with spiced meat or vegetables and slow-cooked.",
+  "bestMonths": [
+   1,
+   2,
+   3,
+   10,
+   11,
+   12
+  ],
+  "fact": "The Taj Mahal in Agra was built in the 17th century by Mughal emperor Shah Jahan as a tomb for his wife."
+ },
+ "IOT": {
+  "rarity": 5
+ },
+ "IRL": {
+  "rarity": 2,
+  "dish": "Irish stew",
+  "dishNote": "Lamb or mutton slow-cooked with potatoes, onions and carrots.",
+  "bestMonths": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "fact": "Newgrange in County Meath is a passage tomb over 5,000 years old, older than Stonehenge and the Giza pyramids."
+ },
+ "IRN": {
+  "rarity": 2,
+  "dish": "Chelow kebab",
+  "dishNote": "Grilled kebab served with buttery saffron rice.",
+  "bestMonths": [
+   3,
+   4,
+   5,
+   9,
+   10,
+   11
+  ],
+  "fact": "Persepolis, ceremonial capital of the Achaemenid Empire, was founded by Darius the Great around 518 BC."
+ },
+ "IRQ": {
+  "rarity": 3,
+  "dish": "Masgouf",
+  "dishNote": "Butterflied carp grilled slowly beside an open fire.",
+  "bestMonths": [
+   3,
+   4,
+   10,
+   11
+  ],
+  "fact": "The land between the Tigris and Euphrates, ancient Mesopotamia, is often called the cradle of civilisation."
+ },
+ "ISL": {
+  "rarity": 3,
+  "dish": "Kjötsúpa",
+  "dishNote": "A hearty soup of lamb with root vegetables.",
+  "bestMonths": [
+   6,
+   7,
+   8,
+   9
+  ],
+  "fact": "Iceland's parliament, the Althing, was founded in 930 and is one of the oldest parliaments in the world."
+ },
+ "ISR": {
+  "rarity": 3,
+  "dish": "Falafel",
+  "dishNote": "Deep-fried balls of ground chickpeas, served in pita with salad and tahini.",
+  "bestMonths": [
+   3,
+   4,
+   5,
+   10,
+   11
+  ],
+  "fact": "The shore of the Dead Sea is the lowest land on Earth, more than 400 metres below sea level."
+ },
+ "ITA": {
+  "rarity": 1,
+  "dish": "Neapolitan pizza",
+  "dishNote": "Thin, soft pizza topped with tomato and mozzarella, baked in a wood-fired oven.",
+  "bestMonths": [
+   4,
+   5,
+   6,
+   9,
+   10
+  ],
+  "fact": "Italy surrounds two independent states within its territory: San Marino and Vatican City."
+ },
+ "JAM": {
+  "rarity": 3,
+  "dish": "Ackee and saltfish",
+  "dishNote": "Ackee fruit sautéed with salt cod, onions and peppers.",
+  "bestMonths": [
+   1,
+   2,
+   3,
+   4,
+   12
+  ],
+  "fact": "Jamaica is the birthplace of reggae music, popularised worldwide by Bob Marley."
+ },
+ "JEY": {
+  "rarity": 4
+ },
+ "JOR": {
+  "rarity": 3,
+  "dish": "Mansaf",
+  "dishNote": "Lamb cooked in a fermented dried yogurt sauce, served over rice.",
+  "bestMonths": [
+   3,
+   4,
+   5,
+   9,
+   10,
+   11
+  ],
+  "fact": "Petra's buildings were carved into rose-red sandstone cliffs by the Nabataeans over 2,000 years ago."
+ },
+ "JPN": {
+  "rarity": 1,
+  "dish": "Sushi",
+  "dishNote": "Vinegared rice paired with raw fish, seafood or vegetables.",
+  "bestMonths": [
+   3,
+   4,
+   5,
+   10,
+   11
+  ],
+  "fact": "Japan is an archipelago of thousands of islands, with four main ones: Honshu, Hokkaido, Kyushu and Shikoku."
+ },
+ "KAZ": {
+  "rarity": 2,
+  "dish": "Beshbarmak",
+  "dishNote": "Boiled meat served over wide flat noodles with an onion broth.",
+  "bestMonths": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "fact": "Kazakhstan is the largest landlocked country in the world."
+ },
+ "KEN": {
+  "rarity": 3,
+  "dish": "Nyama choma",
+  "dishNote": "Grilled meat, usually goat or beef, shared at social gatherings.",
+  "bestMonths": [
+   1,
+   2,
+   7,
+   8,
+   9,
+   10
+  ],
+  "fact": "Each year over a million wildebeest migrate between Tanzania's Serengeti and Kenya's Maasai Mara."
+ },
+ "KGZ": {
+  "rarity": 3,
+  "dish": "Beshbarmak",
+  "dishNote": "Hand-cut noodles topped with boiled mutton or horse meat and onions.",
+  "bestMonths": [
+   6,
+   7,
+   8,
+   9
+  ],
+  "fact": "Issyk-Kul in Kyrgyzstan is one of the largest alpine lakes in the world and does not freeze in winter."
+ },
+ "KHM": {
+  "rarity": 2,
+  "dish": "Fish amok",
+  "dishNote": "Fish steamed in banana leaves with coconut milk and kroeung curry paste.",
+  "bestMonths": [
+   1,
+   2,
+   3,
+   11,
+   12
+  ],
+  "fact": "Angkor Wat is the largest religious monument in the world."
+ },
+ "KIR": {
+  "rarity": 5,
+  "dish": "Raw fish in coconut",
+  "dishNote": "Fresh reef fish marinated in lime juice and coconut milk.",
+  "bestMonths": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "fact": "Kiribati is the only country with territory in all four hemispheres."
+ },
+ "KNA": {
+  "rarity": 4,
+  "dish": "Stewed saltfish",
+  "dishNote": "Salt cod stewed with spices, served with dumplings, plantain and breadfruit.",
+  "bestMonths": [
+   1,
+   2,
+   3,
+   4,
+   12
+  ],
+  "fact": "Saint Kitts and Nevis is the smallest sovereign country in the Western Hemisphere."
+ },
+ "KOR": {
+  "rarity": 2,
+  "dish": "Bibimbap",
+  "dishNote": "Rice topped with vegetables, meat, egg and chilli paste, mixed before eating.",
+  "bestMonths": [
+   4,
+   5,
+   9,
+   10,
+   11
+  ],
+  "fact": "Hangul, the Korean alphabet, was created in the 15th century under King Sejong the Great."
+ },
+ "KWT": {
+  "rarity": 3,
+  "dish": "Machboos",
+  "dishNote": "Spiced rice cooked with lamb or chicken and dried lime.",
+  "bestMonths": [
+   1,
+   2,
+   3,
+   11,
+   12
+  ],
+  "fact": "The Kuwait Towers, opened in 1979, are the best-known landmark on Kuwait City's waterfront."
+ },
+ "LAO": {
+  "rarity": 3,
+  "dish": "Larb",
+  "dishNote": "Minced meat salad with lime, fish sauce, herbs and toasted rice.",
+  "bestMonths": [
+   1,
+   2,
+   3,
+   11,
+   12
+  ],
+  "fact": "Luang Prabang, the former royal capital of Laos, is a UNESCO World Heritage town known for its temples."
+ },
+ "LBN": {
+  "rarity": 3,
+  "dish": "Tabbouleh",
+  "dishNote": "A parsley salad with tomato, mint, onion and bulgur, dressed with lemon and oil.",
+  "bestMonths": [
+   4,
+   5,
+   6,
+   9,
+   10
+  ],
+  "fact": "Byblos in Lebanon is one of the oldest continuously inhabited cities in the world."
+ },
+ "LBR": {
+  "rarity": 5,
+  "dish": "Palm butter",
+  "dishNote": "A rich stew of palm nut pulp with meat or fish, served over rice.",
+  "bestMonths": [
+   1,
+   2,
+   3,
+   4,
+   11,
+   12
+  ],
+  "fact": "Liberia's capital, Monrovia, is named after US President James Monroe."
+ },
+ "LBY": {
+  "rarity": 5,
+  "dish": "Bazeen",
+  "dishNote": "A dense barley-flour dough served with a spicy tomato and lamb stew.",
+  "bestMonths": [
+   3,
+   4,
+   10,
+   11
+  ],
+  "fact": "Leptis Magna in Libya is one of the best-preserved Roman cities in the Mediterranean."
+ },
+ "LCA": {
+  "rarity": 4,
+  "dish": "Green fig and saltfish",
+  "dishNote": "Boiled green bananas served with salt cod sautéed with onions and peppers.",
+  "bestMonths": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   12
+  ],
+  "fact": "Saint Lucia's twin volcanic peaks, the Pitons, are a UNESCO World Heritage Site."
+ },
+ "LIE": {
+  "rarity": 4,
+  "dish": "Käsknöpfle",
+  "dishNote": "Small dumplings tossed with cheese and topped with fried onions.",
+  "bestMonths": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "fact": "Liechtenstein is one of only two doubly landlocked countries in the world, along with Uzbekistan."
+ },
+ "LKA": {
+  "rarity": 3,
+  "dish": "Rice and curry",
+  "dishNote": "Rice served with an array of curries, sambols and pickles.",
+  "bestMonths": [
+   1,
+   2,
+   3,
+   4,
+   12
+  ],
+  "fact": "Sigiriya is a 5th-century rock fortress topped with palace ruins, rising about 180 metres above the plain."
+ },
+ "LSO": {
+  "rarity": 3,
+  "dish": "Papa and moroho",
+  "dishNote": "Stiff maize porridge served with cooked leafy greens.",
+  "bestMonths": [
+   3,
+   4,
+   9,
+   10,
+   11
+  ],
+  "fact": "Lesotho is the only country in the world that lies entirely above 1,000 metres in elevation."
+ },
+ "LTU": {
+  "rarity": 3,
+  "dish": "Cepelinai",
+  "dishNote": "Large potato dumplings stuffed with meat, served with sour cream.",
+  "bestMonths": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "fact": "The Curonian Spit, shared with Russia, is a 98 km sand dune peninsula and a UNESCO World Heritage Site."
+ },
+ "LUX": {
+  "rarity": 3,
+  "dish": "Judd mat Gaardebounen",
+  "dishNote": "Smoked pork collar with broad beans in a creamy sauce.",
+  "bestMonths": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "fact": "Luxembourg is the world's only remaining grand duchy."
+ },
+ "LVA": {
+  "rarity": 3,
+  "dish": "Grey peas with bacon",
+  "dishNote": "Boiled grey peas topped with fried bacon and onion.",
+  "bestMonths": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "fact": "Riga has one of the world's largest collections of Art Nouveau buildings."
+ },
+ "MAC": {
+  "rarity": 2
+ },
+ "MAF": {
+  "rarity": 4
+ },
+ "MAR": {
+  "rarity": 2,
+  "dish": "Tagine",
+  "dishNote": "A slow-cooked stew of meat and vegetables named after its conical clay pot.",
+  "bestMonths": [
+   3,
+   4,
+   5,
+   9,
+   10,
+   11
+  ],
+  "fact": "The University of al-Qarawiyyin in Fez, founded in 859, is often cited as the oldest existing university."
+ },
+ "MCO": {
+  "rarity": 4,
+  "dish": "Barbagiuan",
+  "dishNote": "Fried pastry parcels filled with chard, ricotta and herbs.",
+  "bestMonths": [
+   4,
+   5,
+   6,
+   9,
+   10
+  ],
+  "fact": "Monaco is the second-smallest country in the world, after Vatican City."
+ },
+ "MDA": {
+  "rarity": 4,
+  "dish": "Mămăligă",
+  "dishNote": "A thick cornmeal porridge served with cheese, sour cream and meat.",
+  "bestMonths": [
+   5,
+   6,
+   9,
+   10
+  ],
+  "fact": "Moldova's Mileștii Mici winery holds a Guinness record for the world's largest wine collection, kept in underground tunnels."
+ },
+ "MDG": {
+  "rarity": 4,
+  "dish": "Romazava",
+  "dishNote": "A beef and leafy greens stew, served with rice.",
+  "bestMonths": [
+   4,
+   5,
+   9,
+   10,
+   11
+  ],
+  "fact": "About 90 percent of Madagascar's wildlife is found nowhere else on Earth."
+ },
+ "MDV": {
+  "rarity": 3,
+  "dish": "Garudhiya",
+  "dishNote": "A clear tuna broth eaten with rice, lime, chilli and onion.",
+  "bestMonths": [
+   1,
+   2,
+   3,
+   4,
+   12
+  ],
+  "fact": "The Maldives is the world's lowest-lying country, with an average elevation of about 1.5 metres."
+ },
+ "MEX": {
+  "rarity": 1,
+  "dish": "Mole poblano",
+  "dishNote": "A rich sauce of chillies, spices and chocolate served over turkey or chicken.",
+  "bestMonths": [
+   1,
+   2,
+   3,
+   4,
+   11,
+   12
+  ],
+  "fact": "Mexico City is built on the site of the Aztec capital Tenochtitlan, which stood on an island in Lake Texcoco."
+ },
+ "MHL": {
+  "rarity": 5,
+  "dish": "Breadfruit",
+  "dishNote": "Roasted or baked breadfruit, a starchy staple often eaten with fish.",
+  "bestMonths": [
+   1,
+   2,
+   3,
+   4,
+   12
+  ],
+  "fact": "The Marshall Islands consist of 29 coral atolls and five islands spread across the central Pacific."
+ },
+ "MKD": {
+  "rarity": 3,
+  "dish": "Tavče gravče",
+  "dishNote": "Baked beans with peppers and onions, cooked in an earthenware dish.",
+  "bestMonths": [
+   5,
+   6,
+   9,
+   10
+  ],
+  "fact": "Lake Ohrid, shared with Albania, is one of the oldest lakes in Europe, at over a million years old."
+ },
+ "MLI": {
+  "rarity": 4,
+  "dish": "Tiguadège na",
+  "dishNote": "A stew of meat and vegetables in a rich peanut butter sauce, served with rice.",
+  "bestMonths": [
+   1,
+   2,
+   11,
+   12
+  ],
+  "fact": "The Great Mosque of Djenné in Mali is the largest mud-brick building in the world."
+ },
+ "MLT": {
+  "rarity": 3,
+  "dish": "Stuffat tal-fenek",
+  "dishNote": "Rabbit slowly stewed in wine, tomatoes and garlic.",
+  "bestMonths": [
+   4,
+   5,
+   6,
+   9,
+   10
+  ],
+  "fact": "Malta's Ġgantija temples are over 5,000 years old, older than Stonehenge and the Egyptian pyramids."
+ },
+ "MMR": {
+  "rarity": 3,
+  "dish": "Mohinga",
+  "dishNote": "Rice noodles in a fish and lemongrass broth, often eaten for breakfast.",
+  "bestMonths": [
+   1,
+   2,
+   11,
+   12
+  ],
+  "fact": "Bagan in Myanmar has over 2,000 surviving Buddhist temples and pagodas spread across a plain."
+ },
+ "MNE": {
+  "rarity": 3,
+  "dish": "Njeguški pršut",
+  "dishNote": "Air-dried smoked ham from the mountain village of Njeguši.",
+  "bestMonths": [
+   5,
+   6,
+   9,
+   10
+  ],
+  "fact": "The Bay of Kotor is a winding, fjord-like bay lined with medieval towns beneath steep mountains."
+ },
+ "MNG": {
+  "rarity": 4,
+  "dish": "Buuz",
+  "dishNote": "Steamed dumplings filled with minced mutton or beef.",
+  "bestMonths": [
+   6,
+   7,
+   8,
+   9
+  ],
+  "fact": "Mongolia is the most sparsely populated sovereign country in the world."
+ },
+ "MNP": {
+  "rarity": 4
+ },
+ "MOZ": {
+  "rarity": 3,
+  "dish": "Matapa",
+  "dishNote": "Cassava leaves cooked with ground peanuts, garlic and coconut milk.",
+  "bestMonths": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "fact": "The Bazaruto Archipelago off Mozambique shelters one of the last dugong populations in the western Indian Ocean."
+ },
+ "MRT": {
+  "rarity": 5,
+  "dish": "Méchoui",
+  "dishNote": "Whole lamb roasted slowly over an open fire.",
+  "bestMonths": [
+   1,
+   2,
+   3,
+   11,
+   12
+  ],
+  "fact": "The Richat Structure, or Eye of the Sahara, is a vast circular rock formation about 40 km wide in Mauritania."
+ },
+ "MSR": {
+  "rarity": 5
+ },
+ "MTQ": {
+  "rarity": 4
+ },
+ "MUS": {
+  "rarity": 3,
+  "dish": "Dholl puri",
+  "dishNote": "Thin flatbread stuffed with ground split peas, served with curry and chutney.",
+  "bestMonths": [
+   5,
+   6,
+   9,
+   10,
+   11
+  ],
+  "fact": "Mauritius was the only known home of the dodo, which became extinct in the 17th century."
+ },
+ "MWI": {
+  "rarity": 4,
+  "dish": "Nsima with chambo",
+  "dishNote": "Thick maize porridge served with chambo fish from Lake Malawi.",
+  "bestMonths": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "fact": "Lake Malawi is home to more species of fish than any other lake in the world."
+ },
+ "MYS": {
+  "rarity": 1,
+  "dish": "Nasi lemak",
+  "dishNote": "Coconut rice served with sambal, anchovies, peanuts, egg and cucumber.",
+  "bestMonths": [
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "fact": "Kuala Lumpur's Petronas Towers were the world's tallest buildings from 1998 to 2004."
+ },
+ "MYT": {
+  "rarity": 5
+ },
+ "NAM": {
+  "rarity": 3,
+  "dish": "Kapana",
+  "dishNote": "Street-grilled strips of beef served with spicy salt and salsa.",
+  "bestMonths": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "fact": "Namibia's Namib is considered the oldest desert in the world, at least 55 million years old."
+ },
+ "NCL": {
+  "rarity": 4
+ },
+ "NER": {
+  "rarity": 4,
+  "dish": "Dambou",
+  "dishNote": "Steamed grains of millet or rice mixed with moringa leaves.",
+  "bestMonths": [
+   1,
+   2,
+   11,
+   12
+  ],
+  "fact": "The Aïr Mountains and Ténéré desert in Niger form one of the largest protected areas in Africa."
+ },
+ "NFK": {
+  "rarity": 5
+ },
+ "NGA": {
+  "rarity": 3,
+  "dish": "Jollof rice",
+  "dishNote": "Rice simmered in a spiced tomato and pepper sauce, a West African favourite.",
+  "bestMonths": [
+   1,
+   2,
+   11,
+   12
+  ],
+  "fact": "Nigeria is the most populous country in Africa."
+ },
+ "NIC": {
+  "rarity": 3,
+  "dish": "Nacatamal",
+  "dishNote": "A large tamale of corn dough with pork, rice and vegetables, wrapped in banana leaf.",
+  "bestMonths": [
+   1,
+   2,
+   3,
+   4,
+   12
+  ],
+  "fact": "Lake Nicaragua is the largest lake in Central America and home to freshwater bull sharks."
+ },
+ "NIU": {
+  "rarity": 5
+ },
+ "NLD": {
+  "rarity": 1,
+  "dish": "Stamppot",
+  "dishNote": "Mashed potatoes mixed with vegetables like kale, served with smoked sausage.",
+  "bestMonths": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "fact": "About a quarter of the Netherlands lies below sea level."
+ },
+ "NOR": {
+  "rarity": 2,
+  "dish": "Fårikål",
+  "dishNote": "Mutton and cabbage stewed with whole black peppercorns.",
+  "bestMonths": [
+   2,
+   3,
+   6,
+   7,
+   8
+  ],
+  "fact": "Norway's Sognefjord, the longest and deepest fjord in the country, stretches over 200 km inland."
+ },
+ "NPL": {
+  "rarity": 3,
+  "dish": "Dal bhat",
+  "dishNote": "Steamed rice with lentil soup, often served with vegetable curry and pickles.",
+  "bestMonths": [
+   3,
+   4,
+   5,
+   10,
+   11
+  ],
+  "fact": "Eight of the world's ten highest mountains, including Everest, lie wholly or partly in Nepal."
+ },
+ "NRU": {
+  "rarity": 5,
+  "dish": "Coconut fish",
+  "dishNote": "Fresh fish cooked in coconut milk, often served with rice.",
+  "bestMonths": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "fact": "Nauru is the world's smallest island country, covering about 21 square kilometres."
+ },
+ "NZL": {
+  "rarity": 3,
+  "dish": "Hāngī",
+  "dishNote": "Meat and vegetables slow-cooked in an earth oven heated with hot stones.",
+  "bestMonths": [
+   1,
+   2,
+   3,
+   11,
+   12
+  ],
+  "fact": "New Zealand was one of the last major landmasses to be settled by humans, by Polynesian voyagers around 1300."
+ },
+ "OMN": {
+  "rarity": 3,
+  "dish": "Shuwa",
+  "dishNote": "Marinated lamb or goat slow-cooked for up to two days in an underground pit.",
+  "bestMonths": [
+   1,
+   2,
+   3,
+   10,
+   11,
+   12
+  ],
+  "fact": "Oman's Dhofar region is one of the world's main historic sources of frankincense."
+ },
+ "PAK": {
+  "rarity": 3,
+  "dish": "Nihari",
+  "dishNote": "Slow-cooked beef or lamb shank stew, traditionally eaten for breakfast.",
+  "bestMonths": [
+   4,
+   5,
+   9,
+   10
+  ],
+  "fact": "K2, on the Pakistan–China border, is the second-highest mountain in the world at 8,611 metres."
+ },
+ "PAN": {
+  "rarity": 3,
+  "dish": "Sancocho",
+  "dishNote": "A hearty chicken soup with yam, corn and coriander.",
+  "bestMonths": [
+   1,
+   2,
+   3,
+   4,
+   12
+  ],
+  "fact": "The Panama Canal, which opened in 1914, links the Atlantic and Pacific oceans."
+ },
+ "PCN": {
+  "rarity": 5
+ },
+ "PER": {
+  "rarity": 3,
+  "dish": "Ceviche",
+  "dishNote": "Raw fish cured in lime juice with chilli, onion and coriander.",
+  "bestMonths": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "fact": "Machu Picchu was built by the Inca in the 15th century, high in the Andes."
+ },
+ "PHL": {
+  "rarity": 2,
+  "dish": "Adobo",
+  "dishNote": "Meat braised in vinegar, soy sauce, garlic and bay leaves.",
+  "bestMonths": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   12
+  ],
+  "fact": "The Philippines is made up of more than 7,000 islands."
+ },
+ "PLW": {
+  "rarity": 4,
+  "dish": "Taro with fish",
+  "dishNote": "Boiled taro served with grilled or raw reef fish and coconut.",
+  "bestMonths": [
+   1,
+   2,
+   3,
+   4,
+   11,
+   12
+  ],
+  "fact": "Palau's Jellyfish Lake is home to golden jellyfish whose sting is too weak to be felt by swimmers."
+ },
+ "PNG": {
+  "rarity": 4,
+  "dish": "Mumu",
+  "dishNote": "Pork, sweet potato and greens cooked in an earth oven with hot stones.",
+  "bestMonths": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "fact": "Papua New Guinea has over 800 languages, more than any other country."
+ },
+ "POL": {
+  "rarity": 1,
+  "dish": "Pierogi",
+  "dishNote": "Filled dumplings stuffed with potato, cheese, meat or fruit.",
+  "bestMonths": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   12
+  ],
+  "fact": "The Wieliczka Salt Mine near Kraków contains chapels and statues carved entirely from rock salt."
+ },
+ "PRI": {
+  "rarity": 3
+ },
+ "PRK": {
+  "rarity": 5,
+  "dish": "Naengmyeon",
+  "dishNote": "Cold buckwheat noodles served in a chilled broth.",
+  "bestMonths": [
+   4,
+   5,
+   9,
+   10
+  ],
+  "fact": "Mount Paektu, a volcano on the border with China, is the highest point on the Korean Peninsula."
+ },
+ "PRT": {
+  "rarity": 1,
+  "dish": "Bacalhau à Brás",
+  "dishNote": "Shredded salt cod with onions, thin fried potatoes and scrambled eggs.",
+  "bestMonths": [
+   4,
+   5,
+   6,
+   9,
+   10
+  ],
+  "fact": "Portugal's University of Coimbra, founded in 1290, is one of the oldest universities still in operation."
+ },
+ "PRY": {
+  "rarity": 3,
+  "dish": "Sopa paraguaya",
+  "dishNote": "A savoury cornbread with cheese and onion, despite its name meaning soup.",
+  "bestMonths": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "fact": "The Itaipú Dam, shared by Paraguay and Brazil, is one of the largest hydroelectric plants in the world."
+ },
+ "PSE": {
+  "rarity": 4,
+  "dish": "Musakhan",
+  "dishNote": "Roast chicken with onions, sumac and pine nuts on taboon bread.",
+  "bestMonths": [
+   3,
+   4,
+   5,
+   10,
+   11
+  ],
+  "fact": "Jericho is considered one of the oldest continuously inhabited cities in the world."
+ },
+ "PYF": {
+  "rarity": 4
+ },
+ "QAT": {
+  "rarity": 3,
+  "dish": "Machboos",
+  "dishNote": "Spiced rice with meat or fish, flavoured with dried lime and baharat.",
+  "bestMonths": [
+   1,
+   2,
+   3,
+   11,
+   12
+  ],
+  "fact": "Qatar's Khor Al Adaid, the Inland Sea, is one of the few places in the world where the sea reaches deep into desert."
+ },
+ "REU": {
+  "rarity": 4
+ },
+ "ROU": {
+  "rarity": 2,
+  "dish": "Sarmale",
+  "dishNote": "Cabbage leaves rolled around minced meat and rice, simmered slowly.",
+  "bestMonths": [
+   5,
+   6,
+   9,
+   10
+  ],
+  "fact": "The painted monasteries of Bucovina in Romania are covered in colourful exterior frescoes from the 15th and 16th centuries."
+ },
+ "RUS": {
+  "rarity": 1,
+  "dish": "Pelmeni",
+  "dishNote": "Small dumplings filled with minced meat, served with sour cream.",
+  "bestMonths": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "fact": "Lake Baikal in Siberia is the deepest lake in the world and holds about a fifth of Earth's unfrozen surface fresh water."
+ },
+ "RWA": {
+  "rarity": 3,
+  "dish": "Isombe",
+  "dishNote": "Mashed cassava leaves cooked with aubergine, spinach and palm oil.",
+  "bestMonths": [
+   1,
+   2,
+   6,
+   7,
+   8,
+   9,
+   12
+  ],
+  "fact": "Volcanoes National Park in Rwanda is one of the few places in the world where you can trek to see mountain gorillas."
+ },
+ "SAU": {
+  "rarity": 2,
+  "dish": "Kabsa",
+  "dishNote": "Spiced rice with chicken or lamb, a staple across the Arabian Peninsula.",
+  "bestMonths": [
+   1,
+   2,
+   3,
+   11,
+   12
+  ],
+  "fact": "Hegra near AlUla, with its Nabataean tombs carved into sandstone, was Saudi Arabia's first UNESCO World Heritage Site."
+ },
+ "SDN": {
+  "rarity": 4,
+  "dish": "Ful medames",
+  "dishNote": "Slow-cooked fava beans with oil, cumin and lemon.",
+  "bestMonths": [
+   1,
+   2,
+   11,
+   12
+  ],
+  "fact": "Sudan has more ancient pyramids than Egypt, built by the Kingdom of Kush at sites such as Meroë."
+ },
+ "SEN": {
+  "rarity": 3,
+  "dish": "Thieboudienne",
+  "dishNote": "Fish and rice cooked in a tomato sauce with vegetables.",
+  "bestMonths": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   11,
+   12
+  ],
+  "fact": "Gorée Island off Dakar is a UNESCO World Heritage Site remembered as a symbol of the Atlantic slave trade."
+ },
+ "SGP": {
+  "rarity": 2,
+  "dish": "Hainanese chicken rice",
+  "dishNote": "Poached chicken served with fragrant rice cooked in chicken stock.",
+  "bestMonths": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "fact": "Singapore is one of only three surviving city-states in the world, along with Monaco and Vatican City."
+ },
+ "SGS": {
+  "rarity": 5
+ },
+ "SHN": {
+  "rarity": 5
+ },
+ "SJM": {
+  "rarity": 5
+ },
+ "SLB": {
+  "rarity": 5,
+  "dish": "Cassava pudding",
+  "dishNote": "Grated cassava baked with coconut cream.",
+  "bestMonths": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "fact": "Guadalcanal in the Solomon Islands was the site of a major World War II campaign in 1942 and 1943."
+ },
+ "SLE": {
+  "rarity": 5,
+  "dish": "Cassava leaf stew",
+  "dishNote": "Pounded cassava leaves cooked with palm oil and meat or fish, served over rice.",
+  "bestMonths": [
+   1,
+   2,
+   3,
+   4,
+   11,
+   12
+  ],
+  "fact": "Freetown in Sierra Leone has one of the largest natural harbours in the world."
+ },
+ "SLV": {
+  "rarity": 3,
+  "dish": "Pupusa",
+  "dishNote": "Thick corn tortilla stuffed with cheese, beans or pork, served with pickled cabbage.",
+  "bestMonths": [
+   1,
+   2,
+   3,
+   4,
+   11,
+   12
+  ],
+  "fact": "El Salvador is the smallest country in Central America by area."
+ },
+ "SMR": {
+  "rarity": 5,
+  "dish": "Torta Tre Monti",
+  "dishNote": "A layered wafer cake covered in chocolate, named after San Marino's three towers.",
+  "bestMonths": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "fact": "San Marino is often cited as the world's oldest surviving republic, traditionally founded in 301 AD."
+ },
+ "SOM": {
+  "rarity": 5,
+  "dish": "Bariis iskukaris",
+  "dishNote": "Spiced rice cooked with meat, raisins and cardamom.",
+  "bestMonths": [
+   1,
+   2,
+   3,
+   12
+  ],
+  "fact": "Somalia has the longest coastline of any country on mainland Africa."
+ },
+ "SPM": {
+  "rarity": 5
+ },
+ "SRB": {
+  "rarity": 3,
+  "dish": "Pljeskavica",
+  "dishNote": "A large seasoned minced-meat patty, grilled and served in flatbread.",
+  "bestMonths": [
+   5,
+   6,
+   9,
+   10
+  ],
+  "fact": "Belgrade sits at the confluence of the Sava and Danube rivers."
+ },
+ "SSD": {
+  "rarity": 5,
+  "dish": "Kisra",
+  "dishNote": "Thin fermented sorghum flatbread eaten with stews.",
+  "bestMonths": [
+   1,
+   2,
+   3,
+   12
+  ],
+  "fact": "The Sudd in South Sudan, formed by the White Nile, is one of the largest wetlands in the world."
+ },
+ "STP": {
+  "rarity": 5,
+  "dish": "Calulu",
+  "dishNote": "A stew of smoked fish or chicken with greens and palm oil.",
+  "bestMonths": [
+   6,
+   7,
+   8,
+   9
+  ],
+  "fact": "The equator passes through Rolas Islet, just off the southern tip of São Tomé island."
+ },
+ "SUR": {
+  "rarity": 4,
+  "dish": "Pom",
+  "dishNote": "An oven dish of grated tayer root layered with chicken and citrus.",
+  "bestMonths": [
+   2,
+   3,
+   8,
+   9,
+   10,
+   11
+  ],
+  "fact": "Suriname is the smallest country in South America and one of the most heavily forested in the world."
+ },
+ "SVK": {
+  "rarity": 3,
+  "dish": "Bryndzové halušky",
+  "dishNote": "Small potato dumplings with soft sheep's cheese and bacon.",
+  "bestMonths": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "fact": "Slovakia's High Tatras are the highest range in the Carpathian Mountains."
+ },
+ "SVN": {
+  "rarity": 3,
+  "dish": "Potica",
+  "dishNote": "A rolled sweet bread with a swirl of walnut or other fillings.",
+  "bestMonths": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "fact": "More than half of Slovenia is covered by forest."
+ },
+ "SWE": {
+  "rarity": 2,
+  "dish": "Swedish meatballs",
+  "dishNote": "Meatballs in cream gravy, served with lingonberries and mashed potatoes.",
+  "bestMonths": [
+   5,
+   6,
+   7,
+   8
+  ],
+  "fact": "Sweden's Icehotel in Jukkasjärvi is rebuilt from ice and snow every winter."
+ },
+ "SWZ": {
+  "rarity": 4,
+  "dish": "Sishwala",
+  "dishNote": "Stiff maize porridge, often served with meat or beans.",
+  "bestMonths": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "fact": "Eswatini's Umhlanga, or Reed Dance, is a major cultural festival held each year in late August or September."
+ },
+ "SXM": {
+  "rarity": 4
+ },
+ "SYC": {
+  "rarity": 4,
+  "dish": "Octopus curry",
+  "dishNote": "Tender octopus cooked in coconut milk with Creole spices.",
+  "bestMonths": [
+   4,
+   5,
+   10,
+   11
+  ],
+  "fact": "The coco de mer palm, native to the Seychelles, produces the largest seed of any plant."
+ },
+ "SYR": {
+  "rarity": 4,
+  "dish": "Kibbeh",
+  "dishNote": "Bulgur and minced meat shaped into balls or layers, then baked or fried.",
+  "bestMonths": [
+   3,
+   4,
+   5,
+   10,
+   11
+  ],
+  "fact": "Damascus is one of the oldest continuously inhabited cities in the world."
+ },
+ "TCA": {
+  "rarity": 4
+ },
+ "TCD": {
+  "rarity": 5,
+  "dish": "Boule",
+  "dishNote": "A thick millet or sorghum porridge served with sauce.",
+  "bestMonths": [
+   1,
+   2,
+   11,
+   12
+  ],
+  "fact": "Chad's Ennedi Plateau is famed for its sandstone arches and ancient rock art."
+ },
+ "TGO": {
+  "rarity": 4,
+  "dish": "Fufu",
+  "dishNote": "Pounded yam or cassava served with soup or stew.",
+  "bestMonths": [
+   1,
+   2,
+   11,
+   12
+  ],
+  "fact": "Koutammakou in northern Togo is known for its distinctive mud tower-houses called takienta."
+ },
+ "THA": {
+  "rarity": 1,
+  "dish": "Pad thai",
+  "dishNote": "Stir-fried rice noodles with egg, tofu or shrimp, peanuts and tamarind.",
+  "bestMonths": [
+   1,
+   2,
+   3,
+   11,
+   12
+  ],
+  "fact": "Thailand is the only country in Southeast Asia that was never colonised by a European power."
+ },
+ "TJK": {
+  "rarity": 3,
+  "dish": "Qurutob",
+  "dishNote": "Torn flatbread soaked in a salty yogurt-cheese sauce, topped with onions and herbs.",
+  "bestMonths": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "fact": "The Pamir Mountains, which cover much of Tajikistan, are known as the Roof of the World."
+ },
+ "TKL": {
+  "rarity": 5
+ },
+ "TKM": {
+  "rarity": 5,
+  "dish": "Dograma",
+  "dishNote": "Torn bread, mutton and onions served in a rich broth.",
+  "bestMonths": [
+   4,
+   5,
+   9,
+   10
+  ],
+  "fact": "The Darvaza gas crater in the Karakum Desert has been burning since around 1971."
+ },
+ "TLS": {
+  "rarity": 5,
+  "dish": "Ikan sabuko",
+  "dishNote": "Marinated mackerel grilled and served with tamarind sauce.",
+  "bestMonths": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "fact": "Timor-Leste became a sovereign state in 2002, one of the first new countries of the 21st century."
+ },
+ "TON": {
+  "rarity": 5,
+  "dish": "Lu pulu",
+  "dishNote": "Corned beef and onions wrapped in taro leaves with coconut cream and baked.",
+  "bestMonths": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "fact": "Tonga is the only Pacific island nation that was never formally colonised."
+ },
+ "TTO": {
+  "rarity": 4,
+  "dish": "Doubles",
+  "dishNote": "Two fried flatbreads filled with curried chickpeas.",
+  "bestMonths": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "fact": "Trinidad's Pitch Lake is the largest natural deposit of asphalt in the world."
+ },
+ "TUN": {
+  "rarity": 2,
+  "dish": "Brik",
+  "dishNote": "Crispy fried pastry filled with egg, tuna and parsley.",
+  "bestMonths": [
+   4,
+   5,
+   6,
+   9,
+   10
+  ],
+  "fact": "Carthage, near modern Tunis, was once the capital of a Phoenician empire that rivalled Rome."
+ },
+ "TUR": {
+  "rarity": 1,
+  "dish": "İskender kebab",
+  "dishNote": "Sliced döner meat over bread with tomato sauce, butter and yogurt.",
+  "bestMonths": [
+   4,
+   5,
+   6,
+   9,
+   10
+  ],
+  "fact": "Istanbul spans two continents, Europe and Asia, divided by the Bosphorus strait."
+ },
+ "TUV": {
+  "rarity": 5,
+  "dish": "Pulaka",
+  "dishNote": "Swamp taro, baked or boiled and served with coconut cream.",
+  "bestMonths": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "fact": "Tuvalu is one of the smallest countries in the world, made up of nine low-lying islands and atolls."
+ },
+ "TWN": {
+  "rarity": 2
+ },
+ "TZA": {
+  "rarity": 3,
+  "dish": "Ugali",
+  "dishNote": "Stiff maize porridge served with stews, greens or grilled meat.",
+  "bestMonths": [
+   1,
+   2,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "fact": "Mount Kilimanjaro in Tanzania is the highest mountain in Africa, at 5,895 metres."
+ },
+ "UGA": {
+  "rarity": 3,
+  "dish": "Rolex",
+  "dishNote": "A chapati rolled around an omelette with vegetables, a popular street food.",
+  "bestMonths": [
+   1,
+   2,
+   6,
+   7,
+   8,
+   9,
+   12
+  ],
+  "fact": "Lake Victoria, shared by Uganda, Kenya and Tanzania, is the largest lake in Africa."
+ },
+ "UKR": {
+  "rarity": 2,
+  "dish": "Borscht",
+  "dishNote": "A beetroot soup with cabbage and meat, served with sour cream.",
+  "bestMonths": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "fact": "Kyiv's Saint Sophia Cathedral, founded in the 11th century, is a UNESCO World Heritage Site."
+ },
+ "UNK": {
+  "rarity": 4
+ },
+ "URY": {
+  "rarity": 3,
+  "dish": "Chivito",
+  "dishNote": "A steak sandwich loaded with ham, cheese, egg, lettuce and tomato.",
+  "bestMonths": [
+   1,
+   2,
+   3,
+   11,
+   12
+  ],
+  "fact": "Uruguay hosted and won the first FIFA World Cup, in 1930."
+ },
+ "USA": {
+  "rarity": 1,
+  "dish": "Hamburger",
+  "dishNote": "A grilled beef patty served in a bun with toppings.",
+  "bestMonths": [
+   4,
+   5,
+   6,
+   9,
+   10
+  ],
+  "fact": "Yellowstone, established in 1872, is widely considered the world's first national park."
+ },
+ "UZB": {
+  "rarity": 2,
+  "dish": "Plov",
+  "dishNote": "Rice cooked with lamb, carrots and onions in a large cauldron.",
+  "bestMonths": [
+   4,
+   5,
+   9,
+   10
+  ],
+  "fact": "Samarkand was a major city on the Silk Road, famous for its tiled madrasas on Registan Square."
+ },
+ "VAT": {
+  "rarity": 2,
+  "dish": "Cacio e pepe",
+  "dishNote": "Roman pasta tossed with pecorino cheese and black pepper.",
+  "bestMonths": [
+   4,
+   5,
+   6,
+   9,
+   10
+  ],
+  "fact": "Vatican City is the smallest independent state in the world, at about 0.44 square kilometres."
+ },
+ "VCT": {
+  "rarity": 5,
+  "dish": "Roasted breadfruit and fried jackfish",
+  "dishNote": "Breadfruit roasted over coals, served with fried jackfish.",
+  "bestMonths": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "fact": "La Soufrière on Saint Vincent is an active volcano that last erupted in 2021."
+ },
+ "VEN": {
+  "rarity": 4,
+  "dish": "Pabellón criollo",
+  "dishNote": "Shredded beef with black beans, rice and fried plantains.",
+  "bestMonths": [
+   1,
+   2,
+   3,
+   4,
+   12
+  ],
+  "fact": "Angel Falls in Venezuela is the world's highest uninterrupted waterfall, at 979 metres."
+ },
+ "VGB": {
+  "rarity": 4
+ },
+ "VIR": {
+  "rarity": 4
+ },
+ "VNM": {
+  "rarity": 2,
+  "dish": "Pho",
+  "dishNote": "Rice noodle soup in a fragrant beef or chicken broth with fresh herbs.",
+  "bestMonths": [
+   2,
+   3,
+   4,
+   10,
+   11
+  ],
+  "fact": "Ha Long Bay contains some 1,600 limestone islands and islets."
+ },
+ "VUT": {
+  "rarity": 4,
+  "dish": "Lap lap",
+  "dishNote": "Grated root vegetables and coconut cream baked in leaves in an earth oven.",
+  "bestMonths": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "fact": "Mount Yasur on Tanna is one of the world's most accessible active volcanoes."
+ },
+ "WLF": {
+  "rarity": 5
+ },
+ "WSM": {
+  "rarity": 4,
+  "dish": "Palusami",
+  "dishNote": "Taro leaves baked with coconut cream and onion.",
+  "bestMonths": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "fact": "Samoa moved to the western side of the International Date Line in 2011, skipping 30 December."
+ },
+ "YEM": {
+  "rarity": 5,
+  "dish": "Saltah",
+  "dishNote": "A bubbling meat broth stew topped with frothy fenugreek.",
+  "bestMonths": [
+   1,
+   2,
+   3,
+   10,
+   11,
+   12
+  ],
+  "fact": "Shibam in Yemen is famous for its mud-brick tower houses and is called the Manhattan of the Desert."
+ },
+ "ZAF": {
+  "rarity": 2,
+  "dish": "Bobotie",
+  "dishNote": "Spiced minced meat baked with an egg custard topping.",
+  "bestMonths": [
+   3,
+   4,
+   5,
+   9,
+   10,
+   11
+  ],
+  "fact": "South Africa has three capital cities: Pretoria, Cape Town and Bloemfontein."
+ },
+ "ZMB": {
+  "rarity": 3,
+  "dish": "Nshima",
+  "dishNote": "Stiff maize porridge served with relish of vegetables, meat or fish.",
+  "bestMonths": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "fact": "Victoria Falls on the Zambia–Zimbabwe border is known locally as Mosi-oa-Tunya, \"the smoke that thunders\"."
+ },
+ "ZWE": {
+  "rarity": 3,
+  "dish": "Sadza",
+  "dishNote": "Thick maize porridge eaten with relish, vegetables or meat stew.",
+  "bestMonths": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "fact": "Great Zimbabwe, a medieval stone city, gave the modern country its name."
+ }
+}
