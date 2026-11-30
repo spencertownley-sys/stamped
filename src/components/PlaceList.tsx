@@ -45,7 +45,7 @@ function Row({ p }: { p: Place }) {
               aria-label={`${STATUS_META[k].label}: ${p.name}`}
               onClick={() => setStatus(p.id, on ? null : k)}
               className="min-h-10 rounded-full border-2 px-3 text-sm font-semibold"
-              style={{ borderColor: STATUS_META[k].color, background: on ? STATUS_META[k].color : "transparent", color: on ? "#fff" : STATUS_META[k].color }}
+              style={{ borderColor: STATUS_META[k].color, background: on ? STATUS_META[k].color : "transparent", color: on ? "var(--on-accent)" : STATUS_META[k].color }}
             >
               {short}
             </button>

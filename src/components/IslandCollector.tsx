@@ -71,7 +71,7 @@ export default function IslandCollector() {
             const got = hydrated && (entries[p.id]?.s === "visited" || entries[p.id]?.s === "lived");
             return (
               <li key={p.id}>
-                <button type="button" onClick={() => open(p.id)} className={`rounded-full border-2 px-3 py-1.5 text-sm font-medium ${got ? "border-visited bg-visited text-white" : "border-line"}`}>
+                <button type="button" onClick={() => open(p.id)} className={`rounded-full border-2 px-3 py-1.5 text-sm font-medium ${got ? "border-visited bg-visited text-on-accent" : "border-line"}`}>
                   {p.flag} {p.name}
                 </button>
               </li>

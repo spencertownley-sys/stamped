@@ -24,7 +24,7 @@ export function StatusButtons({ id, size = "md" }: { id: string; size?: "sm" | "
             aria-pressed={on}
             onClick={() => setStatus(id, on ? null : k)}
             className={`rounded-full border-2 font-semibold transition-colors ${size === "sm" ? "min-h-9 px-3 text-sm" : "min-h-11 px-4"}`}
-            style={{ borderColor: STATUS_META[k].color, background: on ? STATUS_META[k].color : "transparent", color: on ? "#fff" : STATUS_META[k].color }}
+            style={{ borderColor: STATUS_META[k].color, background: on ? STATUS_META[k].color : "transparent", color: on ? "var(--on-accent)" : STATUS_META[k].color }}
           >
             {on ? "✓ " : ""}
             {STATUS_META[k].label}

@@ -83,7 +83,7 @@ export default async function Page({ params }: PageProps<"/countries/[slug]">) {
               {MONTHS.map((m, i) => {
                 const good = p.bestMonths!.includes(i + 1);
                 return (
-                  <li key={m} className={`rounded py-2 text-center text-sm font-semibold ${good ? "bg-lived text-white" : "bg-paper-2 text-ink-2"}`}>
+                  <li key={m} className={`rounded py-2 text-center text-sm font-semibold ${good ? "bg-lived text-on-accent" : "bg-paper-2 text-ink-2"}`}>
                     <abbr title={`${m}${good ? ": a good month to go" : ""}`}>{m.slice(0, 3)}</abbr>
                   </li>
                 );

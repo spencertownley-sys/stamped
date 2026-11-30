@@ -19,6 +19,7 @@
   --gold: #b98a1b;
   --focus: #f2b705;
   --cover: #5b1a24;
+  --on-accent: #ffffff;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -38,6 +39,7 @@
     --violet: #a57be0;
     --gold: #d9ab3c;
     --cover: #3a1118;
+    --on-accent: #12151f;
   }
 }
 
@@ -55,6 +57,7 @@
   --color-violet: var(--violet);
   --color-gold: var(--gold);
   --color-cover: var(--cover);
+  --color-on-accent: var(--on-accent);
   --font-sans: var(--font-inter), system-ui, sans-serif;
   --font-display: var(--font-barlow), "Arial Narrow", sans-serif;
   --font-stamp: var(--font-courier), "Courier New", monospace;
@@ -127,7 +130,7 @@ h3 {
 .btn-primary {
   background: var(--visited);
   border-color: var(--visited);
-  color: #fff;
+  color: var(--on-accent);
 }
 .btn-primary:hover {
   background: color-mix(in oklab, var(--visited) 85%, black);
