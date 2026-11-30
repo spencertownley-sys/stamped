@@ -12,7 +12,7 @@ export default function Page() {
       <h2>Share links</h2>
       <p>A share link contains your name (if you set one), your home country and your lists of visited, lived and want-to-go places, compressed into the part of the link after the # sign. That part is never sent to our server. Anyone you give the link to can see that information. Notes, ratings, years and trips are never included.</p>
       <h2>With an account (optional)</h2>
-      <p>If you sign in with your email, we store your email address and a copy of your travel data in our database (Supabase) so you can use it on other devices. If you turn on a public profile, your username, display name and map become visible to anyone with the link; notes stay private. You can delete your data by clearing your map and signing out, or ask us to delete your account.</p>
+      <p>If you sign in with your email, we store your email address and a copy of your travel data in our database (Supabase) so you can use it on other devices. If you turn on a public profile, your username, display name and map become visible to anyone with the link; notes stay private. You can delete your synced map and profile at any time with Delete account data in Settings. To have your sign-in record removed as well, contact the site owner through the project&apos;s GitHub repository.</p>
       <h2>Analytics</h2>
       <p>We may count anonymous events such as &ldquo;a share image was downloaded&rdquo; using PostHog, set up without cookies, without personal profiles, without session recording and with Do Not Track respected. Events never include the countries you&apos;ve visited, notes or names.</p>
       <h2>Hosting</h2>

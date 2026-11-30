@@ -177,7 +177,7 @@ export default function WorldMap({ fill, onSelect, scratch, onScratch, showSubna
           </linearGradient>
           <pattern id="hatch-only-them" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
             <rect width="5" height="5" fill="var(--land)" />
-            <rect width="2.2" height="5" fill="var(--violet)" />
+            <rect width="2.2" height="5" fill="var(--want)" />
           </pattern>
         </defs>
         <g ref={gRef}>

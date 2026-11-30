@@ -1,7 +1,7 @@
 "use client";
 import Link from "next/link";
-import { useCallback, useEffect, useRef } from "react";
-import { useUi } from "@/lib/hooks";
+import { useCallback, useRef } from "react";
+import { useDialog, useUi } from "@/lib/hooks";
 import { BY_ID, MONTHS, flagOf, kindLabel } from "@/lib/places";
 import { RARITY_LABEL } from "@/lib/stats";
 import { useStore } from "@/lib/store";
@@ -20,17 +20,7 @@ export default function PlaceSheet() {
   const ref = useRef<HTMLDivElement>(null);
   const place = id ? BY_ID.get(id) : undefined;
 
-  useEffect(() => {
-    if (!id) return;
-    const prev = document.activeElement as HTMLElement | null;
-    ref.current?.focus();
-    const onKey = (e: KeyboardEvent) => e.key === "Escape" && close();
-    window.addEventListener("keydown", onKey);
-    return () => {
-      window.removeEventListener("keydown", onKey);
-      prev?.focus?.();
-    };
-  }, [id, close]);
+  useDialog(ref, !!id, close);
 
   if (!place) return null;
   const been = entry?.s === "visited" || entry?.s === "lived";

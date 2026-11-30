@@ -3,6 +3,7 @@ import { create } from "zustand";
 import { persist, createJSONStorage } from "zustand/middleware";
 import type { AppData, Entry, Settings, Status, Trip } from "./types";
 import { SUBNATIONAL } from "./places";
+import { track } from "./analytics";
 
 export const STORAGE_KEY = "stamped:v1";
 const SUBNATIONAL_PARENT: Record<string, string> = Object.fromEntries(SUBNATIONAL.map((p) => [p.id, p.parent!]));
@@ -41,7 +42,8 @@ export const useStore = create<Store>()(
   persist(
     (set, get) => ({
       ...emptyData(),
-      setStatus: (id, s) =>
+      setStatus: (id, s) => {
+        if (s) track("mark", { status: s });
         set((st) => {
           const entries = { ...st.entries };
           if (!s) delete entries[id];
@@ -52,7 +54,8 @@ export const useStore = create<Store>()(
             entries[parent] = { ...entries[parent], s: "visited", t: now() };
           }
           return { entries, updatedAt: now() };
-        }),
+        });
+      },
       cycle: (id) => {
         const cur = get().entries[id]?.s ?? null;
         get().setStatus(id, ORDER[(ORDER.indexOf(cur) + 1) % ORDER.length]);
@@ -86,6 +89,8 @@ export const useStore = create<Store>()(
             const e = entries[id];
             const s: Status = e?.s === "lived" ? "lived" : "visited";
             entries[id] = { ...e, s, y: e?.y && year ? Math.min(e.y, year) : e?.y ?? year, t: now() };
+            const parent = SUBNATIONAL_PARENT[id];
+            if (parent && entries[parent]?.s !== "visited" && entries[parent]?.s !== "lived") entries[parent] = { ...entries[parent], s: "visited", t: now() };
           }
           return { trips, entries, updatedAt: now() };
         }),

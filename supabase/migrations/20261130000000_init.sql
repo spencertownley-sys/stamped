@@ -22,6 +22,7 @@ alter table public.travel_data enable row level security;
 -- Each person reads and writes only their own rows.
 create policy "own profile: select" on public.profiles for select to authenticated using ((select auth.uid()) = id);
 create policy "own profile: insert" on public.profiles for insert to authenticated with check ((select auth.uid()) = id);
+create policy "own profile: delete" on public.profiles for delete to authenticated using ((select auth.uid()) = id);
 create policy "own profile: update" on public.profiles for update to authenticated using ((select auth.uid()) = id) with check ((select auth.uid()) = id);
 
 create policy "own data: select" on public.travel_data for select to authenticated using ((select auth.uid()) = user_id);

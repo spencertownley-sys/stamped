@@ -122,7 +122,7 @@ export default function Globe() {
     if (!ll) return null;
     const f = world.find((g) => geoContains(g, ll));
     if (f) return f.id as string;
-    // nearest small place within ~150 km
+    // nearest small place within ~190 km (0.03 rad)
     let best: string | null = null;
     let bd = 0.03;
     for (const p of PLACES) {

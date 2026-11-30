@@ -1,6 +1,6 @@
 // Builds the place catalogue and simplified map geometry used by the app.
 // Run with: npm run data
-// Sources: world-countries (MIT), world-atlas / Natural Earth (public domain).
+// Sources: world-countries (ODbL 1.0, so src/data/places.json is ODbL too), world-atlas / Natural Earth (public domain).
 import fs from "node:fs";
 import path from "node:path";
 import { createRequire } from "node:module";

@@ -4,7 +4,6 @@ import { CONTINENTS, COUNTRIES, TERRITORIES, US_STATES, CA_PROVINCES, MONTHS, fl
 import { useHydrated } from "@/lib/hooks";
 import { useStore } from "@/lib/store";
 import type { Place, Status } from "@/lib/types";
-import { track } from "@/lib/analytics";
 import Silhouette from "./Silhouette";
 import { Empty, PageTitle } from "./ui";
 
@@ -52,7 +51,6 @@ export default function SwipeDeck() {
     const prev = entries[card.id]?.s;
     setHistory((h) => [...h.slice(-30), { id: card.id, prev }]);
     setFly(kind === "lived" ? "right" : kind);
-    track("mark", { mode: "swipe" });
     setTimeout(() => {
       if (kind === "left") setSkipped((s) => new Set(s).add(card.id));
       else setStatus(card.id, kind === "right" ? "visited" : kind === "up" ? "want" : "lived");

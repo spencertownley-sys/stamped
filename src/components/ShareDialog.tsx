@@ -1,6 +1,6 @@
 "use client";
-import { useEffect, useRef, useState } from "react";
-import { useGeo, useUi } from "@/lib/hooks";
+import { useCallback, useEffect, useRef, useState } from "react";
+import { useDialog, useGeo, useUi } from "@/lib/hooks";
 import { canvasToBlob, renderShareImage, type ImageFormat } from "@/lib/shareImage";
 import { shareUrl, toPayload } from "@/lib/share";
 import { useStore } from "@/lib/store";
@@ -33,13 +33,8 @@ export default function ShareDialog() {
     };
   }, [open, world, entries, settings.name, format]);
 
-  useEffect(() => {
-    if (!open) return;
-    dialog.current?.focus();
-    const onKey = (e: KeyboardEvent) => e.key === "Escape" && setOpen(false);
-    window.addEventListener("keydown", onKey);
-    return () => window.removeEventListener("keydown", onKey);
-  }, [open, setOpen]);
+  const close = useCallback(() => setOpen(false), [setOpen]);
+  useDialog(dialog, open, close);
 
   if (!open) return null;
 

@@ -115,7 +115,7 @@ export function renderShareImage(world: GeoFeature[], entries: Record<string, En
   ctx.restore();
   ctx.fillStyle = C.ink2;
   ctx.font = "500 26px Inter, system-ui, sans-serif";
-  ctx.fillText("Count your countries at stamped", 60, H - 60);
+  ctx.fillText(`Count your countries at ${window.location.host}`, 60, H - 60);
   return canvas;
 }
 

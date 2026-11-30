@@ -47,10 +47,10 @@ export default function StatsView() {
 
   const figures = [
     { v: `${t.countries}`, l: `of ${COUNTRY_TOTAL} countries`, s: `${t.pct.toFixed(1)}% of the world` },
-    { v: `${t.territories}`, l: "territories and islands", s: "counted separately" },
     { v: `${area.pct.toFixed(1)}%`, l: "of Earth's land", s: `${Math.round(area.km2 / 1000).toLocaleString("en-US")}k km²` },
     { v: `${rar.score}`, l: "rarity score", s: rar.rarest ? `Rarest: ${rar.rarest.name}` : "Rare places score more" },
   ];
+  if (data.settings.showTerritories) figures.splice(1, 0, { v: `${t.territories}`, l: "territories and islands", s: "counted separately" });
   if (data.settings.showSubnational) figures.push({ v: `${t.states}`, l: "US states and DC", s: `${t.provinces} of 13 provinces` });
 
   return (

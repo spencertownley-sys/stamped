@@ -73,13 +73,13 @@ function Editor({ initial, onDone }: { initial: Trip; onDone: () => void }) {
               <span className="flex-1">
                 {BY_ID.get(id)?.flag} {BY_ID.get(id)?.name}
               </span>
-              <button type="button" className="h-9 w-9 rounded hover:bg-paper" aria-label={`Move ${BY_ID.get(id)?.name} up`} onClick={() => move(i, -1)}>
+              <button type="button" className="h-11 w-11 rounded hover:bg-paper" aria-label={`Move ${BY_ID.get(id)?.name} up`} onClick={() => move(i, -1)}>
                 ↑
               </button>
-              <button type="button" className="h-9 w-9 rounded hover:bg-paper" aria-label={`Move ${BY_ID.get(id)?.name} down`} onClick={() => move(i, 1)}>
+              <button type="button" className="h-11 w-11 rounded hover:bg-paper" aria-label={`Move ${BY_ID.get(id)?.name} down`} onClick={() => move(i, 1)}>
                 ↓
               </button>
-              <button type="button" className="h-9 w-9 rounded hover:bg-paper" aria-label={`Remove ${BY_ID.get(id)?.name}`} onClick={() => setT({ ...t, stops: t.stops.filter((x) => x !== id) })}>
+              <button type="button" className="h-11 w-11 rounded hover:bg-paper" aria-label={`Remove ${BY_ID.get(id)?.name}`} onClick={() => setT({ ...t, stops: t.stops.filter((x) => x !== id) })}>
                 ×
               </button>
             </li>

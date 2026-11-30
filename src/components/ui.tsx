@@ -23,7 +23,7 @@ export function StatusButtons({ id, size = "md" }: { id: string; size?: "sm" | "
             type="button"
             aria-pressed={on}
             onClick={() => setStatus(id, on ? null : k)}
-            className={`rounded-full border-2 font-semibold transition-colors ${size === "sm" ? "min-h-9 px-3 text-sm" : "min-h-11 px-4"}`}
+            className={`rounded-full border-2 font-semibold transition-colors ${size === "sm" ? "min-h-11 px-3 text-sm" : "min-h-11 px-4"}`}
             style={{ borderColor: STATUS_META[k].color, background: on ? STATUS_META[k].color : "transparent", color: on ? "var(--on-accent)" : STATUS_META[k].color }}
           >
             {on ? "✓ " : ""}
@@ -46,7 +46,7 @@ export function Stars({ value, onChange, label = "Rating" }: { value?: number; o
           aria-checked={value === n}
           aria-label={`${n} star${n > 1 ? "s" : ""}`}
           onClick={() => onChange(value === n ? undefined : n)}
-          className="grid h-10 w-10 place-items-center text-2xl leading-none"
+          className="grid h-11 w-11 place-items-center text-2xl leading-none"
           style={{ color: value && n <= value ? "var(--gold)" : "var(--line)" }}
         >
           ★

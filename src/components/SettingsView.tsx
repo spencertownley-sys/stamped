@@ -4,8 +4,9 @@ import { PageTitle } from "./ui";
 import { useHydrated } from "@/lib/hooks";
 import { snapshot, useStore } from "@/lib/store";
 import { COUNTRIES } from "@/lib/places";
-import { getProfile, saveProfile, sendMagicLink, signOut, syncEnabled, useUser, type Profile } from "@/lib/sync";
+import { deleteAccountData, getProfile, saveProfile, sendMagicLink, signOut, syncEnabled, useUser, type Profile } from "@/lib/sync";
 import type { AppData } from "@/lib/types";
+import { track } from "@/lib/analytics";
 
 function Account() {
   const { user, loading } = useUser();
@@ -86,6 +87,18 @@ function Account() {
           <button className="btn btn-quiet" type="button" onClick={() => signOut()}>
             Sign out
           </button>
+          <button
+            className="btn btn-quiet"
+            type="button"
+            onClick={async () => {
+              const err = await deleteAccountData(user.id);
+              if (err) return setMsg(err);
+              await signOut();
+              setMsg("Your synced map and profile were deleted. The copy in this browser is untouched.");
+            }}
+          >
+            Delete account data
+          </button>
         </div>
         <p role="status" className="text-sm text-ink-2">
           {msg}
@@ -107,6 +120,7 @@ export default function SettingsView() {
   const [exportUrl, setExportUrl] = useState("");
 
   const makeExport = () => {
+    track("data_export");
     const blob = new Blob([JSON.stringify(snapshot(), null, 2)], { type: "application/json" });
     if (exportUrl) URL.revokeObjectURL(exportUrl);
     setExportUrl(URL.createObjectURL(blob));

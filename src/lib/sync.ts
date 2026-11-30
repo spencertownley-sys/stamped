@@ -68,6 +68,14 @@ export async function push(userId: string) {
   if (error) throw error;
 }
 
+/** Removes the synced copy and the profile. The sign-in record itself needs the project owner to remove. */
+export async function deleteAccountData(userId: string): Promise<string | null> {
+  const sb = supabase()!;
+  const a = await sb.from("travel_data").delete().eq("user_id", userId);
+  const b = await sb.from("profiles").delete().eq("id", userId);
+  return a.error?.message ?? b.error?.message ?? null;
+}
+
 export interface Profile {
   username: string | null;
   display_name: string | null;

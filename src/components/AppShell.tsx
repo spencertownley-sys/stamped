@@ -31,6 +31,8 @@ const MORE = [
   { href: "/countries", label: "Country guide" },
   { href: "/settings", label: "Settings and account" },
   { href: "/about", label: "About" },
+  { href: "/privacy", label: "Privacy" },
+  { href: "/terms", label: "Terms" },
 ];
 
 function Icon({ d }: { d: string }) {
@@ -92,6 +94,13 @@ function ActiveNavLinks({ variant }: { variant: "top" | "bottom" }) {
 export default function AppShell({ children }: { children: React.ReactNode }) {
   const [moreOpen, setMoreOpen] = useState(false);
   const setShareOpen = useUi((s) => s.setShareOpen);
+
+  useEffect(() => {
+    if (!moreOpen) return;
+    const onKey = (e: KeyboardEvent) => e.key === "Escape" && setMoreOpen(false);
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [moreOpen]);
 
   useEffect(() => {
     initAnalytics();

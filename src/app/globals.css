@@ -16,7 +16,7 @@
   --lived: #1f5f45;
   --want: #2457a6;
   --violet: #6a3d9a;
-  --gold: #b98a1b;
+  --gold: #8a6410;
   --focus: #f2b705;
   --cover: #5b1a24;
   --on-accent: #ffffff;
@@ -91,7 +91,7 @@ h3 {
 }
 
 :focus-visible {
-  outline: 3px solid var(--focus);
+  outline: 3px solid var(--want);
   outline-offset: 2px;
 }
 

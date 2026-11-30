@@ -7,7 +7,6 @@ import { useHydrated, useToday, useUi } from "@/lib/hooks";
 import { useStore } from "@/lib/store";
 import { COUNTRY_TOTAL, BY_ID } from "@/lib/places";
 import { landArea, suggestions, totals } from "@/lib/stats";
-import { track } from "@/lib/analytics";
 
 export default function MapHome() {
   const hydrated = useHydrated();
@@ -28,7 +27,6 @@ export default function MapHome() {
   const select = (id: string) => {
     if (settings.quickTap) {
       cycle(id);
-      track("mark", { mode: "map-quick" });
     } else open(id);
   };
 
@@ -47,7 +45,7 @@ export default function MapHome() {
           </h1>
           <p className="mt-1 text-ink-2">
             {hydrated && t.countries > 0
-              ? [`${t.pct.toFixed(1)}% of the world`, `${area.pct.toFixed(1)}% of Earth's land`, t.territories ? `${t.territories} territories` : "", settings.showSubnational ? `${t.states} states, ${t.provinces} provinces` : ""].filter(Boolean).join(" · ")
+              ? [`${t.pct.toFixed(1)}% of the world`, `${area.pct.toFixed(1)}% of Earth's land`, settings.showTerritories && t.territories ? `${t.territories} territories` : "", settings.showSubnational ? `${t.states} states, ${t.provinces} provinces` : ""].filter(Boolean).join(" · ")
               : "Tap the countries and islands you've visited. Everything saves on this device, no sign-up needed."}
           </p>
           <div className="mt-3 max-w-md">
@@ -66,15 +64,15 @@ export default function MapHome() {
 
       <section aria-label="Map" className="paper-card overflow-hidden">
         <div className="flex flex-wrap items-center gap-x-4 gap-y-1 border-b border-line px-3 py-2 text-sm">
-          <label className="flex min-h-9 items-center gap-2">
+          <label className="flex min-h-11 items-center gap-2">
             <input type="checkbox" className="h-5 w-5 accent-[var(--visited)]" checked={settings.quickTap} onChange={(ev) => setSettings({ quickTap: ev.target.checked })} />
             Quick tap <span className="hidden text-ink-2 sm:inline">(tap cycles status)</span>
           </label>
-          <label className="flex min-h-9 items-center gap-2">
+          <label className="flex min-h-11 items-center gap-2">
             <input type="checkbox" className="h-5 w-5 accent-[var(--gold)]" checked={scratch} onChange={(ev) => setScratch(ev.target.checked)} />
             Scratch-off <span className="hidden text-ink-2 sm:inline">(rub to reveal)</span>
           </label>
-          <label className="flex min-h-9 items-center gap-2">
+          <label className="flex min-h-11 items-center gap-2">
             <input type="checkbox" className="h-5 w-5 accent-[var(--want)]" checked={settings.showSubnational} onChange={(ev) => setSettings({ showSubnational: ev.target.checked })} />
             <span className="sm:hidden">US states, CA provinces</span>
             <span className="hidden sm:inline">US states and Canadian provinces</span>

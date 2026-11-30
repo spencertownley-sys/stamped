@@ -15,7 +15,7 @@ export default function Page() {
       <ul>
         <li>Country outlines: Natural Earth (public domain), via the world-atlas package.</li>
         <li>States and provinces: Natural Earth admin-1 boundaries.</li>
-        <li>Country names, capitals, areas and borders: the world-countries dataset (MIT licence).</li>
+        <li>Country names, capitals, areas and borders: the world-countries dataset by Mohammed Le Doze, under the Open Database License (ODbL 1.0). Stamped&apos;s place list is a derived database under the same licence.</li>
         <li>Rarity, best months, signature dishes and facts: compiled for Stamped as general guidance. Rarity bands are based on approximate yearly international arrivals before 2020.</li>
       </ul>
       <p>Map boundaries are simplified for speed and are not a statement on any border or dispute.</p>

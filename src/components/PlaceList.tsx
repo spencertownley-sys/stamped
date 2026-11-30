@@ -44,7 +44,7 @@ function Row({ p }: { p: Place }) {
               aria-pressed={on}
               aria-label={`${STATUS_META[k].label}: ${p.name}`}
               onClick={() => setStatus(p.id, on ? null : k)}
-              className="min-h-10 rounded-full border-2 px-3 text-sm font-semibold"
+              className="min-h-11 rounded-full border-2 px-3 text-sm font-semibold"
               style={{ borderColor: STATUS_META[k].color, background: on ? STATUS_META[k].color : "transparent", color: on ? "var(--on-accent)" : STATUS_META[k].color }}
             >
               {short}
@@ -59,6 +59,7 @@ function Row({ p }: { p: Place }) {
 export default function PlaceList() {
   const hydrated = useHydrated();
   const entries = useStore((s) => s.entries);
+  const showTerritories = useStore((s) => s.settings.showTerritories);
   const [scope, setScope] = useState<Scope>("countries");
   const [filter, setFilter] = useState<Filter>("all");
   const [q, setQ] = useState("");
@@ -92,7 +93,7 @@ export default function PlaceList() {
       </PageTitle>
       <div className="sticky top-14 z-20 -mx-[max(4vw,16px)] grid gap-3 border-b border-line bg-paper/95 px-[max(4vw,16px)] py-3 backdrop-blur">
         <div role="tablist" aria-label="What to count" className="flex gap-1 overflow-x-auto">
-          {SCOPES.map((s) => (
+          {SCOPES.filter((s) => s.id !== "territories" || showTerritories || scope === "territories").map((s) => (
             <button key={s.id} role="tab" type="button" aria-selected={scope === s.id} onClick={() => setScope(s.id)} className={`shrink-0 rounded-lg px-3 py-2 font-semibold ${scope === s.id ? "bg-ink text-paper" : "hover:bg-paper-2"}`}>
               {s.label} <span className="tnum text-sm opacity-75">{beenIn(s.list)}/{s.list.length}</span>
             </button>
