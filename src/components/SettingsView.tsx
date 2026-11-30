@@ -12,6 +12,7 @@ function Account() {
   const { user, loading } = useUser();
   const [email, setEmail] = useState("");
   const [msg, setMsg] = useState("");
+  const [confirmDelete, setConfirmDelete] = useState(false);
   const [profile, setProfile] = useState<Profile>({ username: "", display_name: "", is_public: false });
   useEffect(() => {
     if (user) getProfile(user.id).then((p) => p && setProfile({ username: p.username ?? "", display_name: p.display_name ?? "", is_public: p.is_public }));
@@ -87,18 +88,25 @@ function Account() {
           <button className="btn btn-quiet" type="button" onClick={() => signOut()}>
             Sign out
           </button>
-          <button
-            className="btn btn-quiet"
-            type="button"
-            onClick={async () => {
-              const err = await deleteAccountData(user.id);
-              if (err) return setMsg(err);
-              await signOut();
-              setMsg("Your synced map and profile were deleted. The copy in this browser is untouched.");
-            }}
-          >
-            Delete account data
-          </button>
+          {confirmDelete ? (
+            <button
+              className="btn btn-primary"
+              type="button"
+              onClick={async () => {
+                const err = await deleteAccountData(user.id);
+                setConfirmDelete(false);
+                if (err) return setMsg(err);
+                await signOut();
+                setMsg("Your synced map and profile were deleted. The copy in this browser is untouched.");
+              }}
+            >
+              Yes, delete synced data
+            </button>
+          ) : (
+            <button className="btn btn-quiet" type="button" onClick={() => setConfirmDelete(true)}>
+              Delete account data
+            </button>
+          )}
         </div>
         <p role="status" className="text-sm text-ink-2">
           {msg}
