@@ -114,3 +114,11 @@ describe("analytics", () => {
     expect(analyticsKey("stamped-git-main-spencer-s-projects18.vercel.app")).toBeUndefined();
   });
 });
+
+describe("accounts and sync", () => {
+  it("connects to Supabase only on the production host unless configured", async () => {
+    const { supabaseConfig } = await import("./sync");
+    expect(supabaseConfig("stamped-murex.vercel.app")?.url).toMatch(/^https:\/\/.+\.supabase\.co$/);
+    expect(supabaseConfig("localhost:3000")).toBeNull();
+  });
+});

@@ -56,3 +56,7 @@ $$;
 
 revoke all on function public.public_travel_record(text) from public;
 grant execute on function public.public_travel_record(text) to anon, authenticated;
+
+-- Explicit table privileges for the Data API (row-level security still limits rows).
+revoke all on public.profiles, public.travel_data from anon;
+grant select, insert, update, delete on public.profiles, public.travel_data to authenticated;

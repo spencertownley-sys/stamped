@@ -4,12 +4,13 @@ import { PageTitle } from "./ui";
 import { useHydrated } from "@/lib/hooks";
 import { snapshot, useStore } from "@/lib/store";
 import { COUNTRIES } from "@/lib/places";
-import { deleteAccountData, getProfile, saveProfile, sendMagicLink, signOut, syncEnabled, useUser, type Profile } from "@/lib/sync";
+import { deleteAccountData, getProfile, saveProfile, sendMagicLink, signOut, useSyncEnabled, useUser, type Profile } from "@/lib/sync";
 import type { AppData } from "@/lib/types";
 import { track } from "@/lib/analytics";
 
 function Account() {
   const { user, loading } = useUser();
+  const syncOn = useSyncEnabled();
   const [email, setEmail] = useState("");
   const [msg, setMsg] = useState("");
   const [confirmDelete, setConfirmDelete] = useState(false);
@@ -18,7 +19,7 @@ function Account() {
     if (user) getProfile(user.id).then((p) => p && setProfile({ username: p.username ?? "", display_name: p.display_name ?? "", is_public: p.is_public }));
   }, [user]);
 
-  if (!syncEnabled)
+  if (!syncOn)
     return (
       <p className="text-ink-2">
         Sign-in and sync aren&apos;t switched on for this copy of Stamped yet. Your map is saved in this browser. To move it to another device, use Export below and Import there, or share a link.
@@ -33,7 +34,7 @@ function Account() {
           e.preventDefault();
           setMsg("Sending…");
           const err = await sendMagicLink(email);
-          setMsg(err ?? "Check your email for a sign-in link. Your map here will be saved to your account.");
+          setMsg(err ?? "Check your email for a sign-in link and open it in this browser. Your map here will be saved to your account.");
         }}
       >
         <p className="text-ink-2">Optional. Sign in to back up your map, use it on other devices, and get a public profile link.</p>

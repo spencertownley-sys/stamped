@@ -6,6 +6,7 @@ All notable changes to Stamped are recorded here. The format follows [Keep a Cha
 
 - Live at https://stamped-murex.vercel.app.
 - Analytics on: anonymous PostHog events from the production site only (own project, IPs discarded, no cookies, profiles or replays). Privacy page updated.
+- Accounts and sync on: email sign-in, automatic sync, public profiles and account data deletion, backed by a dedicated Supabase project with row-level security. Sign-in emails reach Supabase team members only until custom SMTP is set up.
 - `E2E_BASE_URL` runs the Playwright suite against a deployed site.
 - CI generates Next.js route types (`next typegen`) before type-checking.
 

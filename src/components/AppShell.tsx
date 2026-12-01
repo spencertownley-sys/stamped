@@ -7,7 +7,7 @@ import { useStore } from "@/lib/store";
 import { totals } from "@/lib/stats";
 import { COUNTRY_TOTAL } from "@/lib/places";
 import { initAnalytics } from "@/lib/analytics";
-import { useAutoSync, useUser, syncEnabled } from "@/lib/sync";
+import { useAutoSync, useUser } from "@/lib/sync";
 import PlaceSheet from "./PlaceSheet";
 import ShareDialog from "./ShareDialog";
 
@@ -58,7 +58,7 @@ function Counter() {
 function SyncBadge() {
   const { user } = useUser();
   const state = useAutoSync(user);
-  if (!syncEnabled || !user) return null;
+  if (!user) return null;
   const text = { idle: "", syncing: "Saving…", saved: "Synced", error: "Sync paused" }[state];
   return (
     <span className="hidden text-xs text-ink-2 sm:inline" role="status">

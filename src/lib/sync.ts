@@ -1,43 +1,69 @@
 "use client";
 import { createClient, type SupabaseClient, type User } from "@supabase/supabase-js";
-import { useEffect, useState } from "react";
+import { useEffect, useState, useSyncExternalStore } from "react";
 import { snapshot, useStore } from "./store";
 import type { AppData } from "./types";
 
-const URL = process.env.NEXT_PUBLIC_SUPABASE_URL;
-const KEY = process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY;
+/**
+ * The production site's Supabase project ("stamped"). The URL and publishable key are public by design:
+ * row-level security decides what each signed-in person can read or write. They are used only on the
+ * production host, so local development, previews and forks stay guest-only unless
+ * NEXT_PUBLIC_SUPABASE_URL and NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY are set.
+ */
+const PRODUCTION_HOST = "stamped-murex.vercel.app";
+const PRODUCTION = { url: "https://ftrigzikwmmpvywqirky.supabase.co", key: "sb_publishable_LCdqHkBp39G8gBTGoAB8QQ_JdUZ7QvP" };
 
-/** Accounts are optional: everything works as a guest. Sync turns on only when both env vars are set. */
-export const syncEnabled = Boolean(URL && KEY);
+export function supabaseConfig(host: string): { url: string; key: string } | null {
+  const url = process.env.NEXT_PUBLIC_SUPABASE_URL;
+  const key = process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY;
+  if (url && key) return { url, key };
+  return host === PRODUCTION_HOST ? PRODUCTION : null;
+}
+
+/** Accounts are optional: everything works as a guest. */
+export function isSyncEnabled(): boolean {
+  return typeof window !== "undefined" && supabaseConfig(window.location.host) !== null;
+}
+
+/** `null` while prerendering, then whether sign-in is available on this host. */
+export function useSyncEnabled(): boolean | null {
+  return useSyncExternalStore(
+    () => () => {},
+    () => isSyncEnabled(),
+    () => null,
+  );
+}
 
 let client: SupabaseClient | null = null;
 export function supabase(): SupabaseClient | null {
-  if (!syncEnabled) return null;
-  client ??= createClient(URL!, KEY!, { auth: { flowType: "pkce", persistSession: true, detectSessionInUrl: true } });
+  if (typeof window === "undefined") return null;
+  const cfg = supabaseConfig(window.location.host);
+  if (!cfg) return null;
+  client ??= createClient(cfg.url, cfg.key, { auth: { flowType: "pkce", persistSession: true, detectSessionInUrl: true } });
   return client;
 }
 
 export function useUser(): { user: User | null; loading: boolean } {
-  const [user, setUser] = useState<User | null>(null);
-  const [loading, setLoading] = useState(syncEnabled);
+  const enabled = useSyncEnabled();
+  const [state, setState] = useState<{ user: User | null; checked: boolean }>({ user: null, checked: false });
   useEffect(() => {
     const sb = supabase();
     if (!sb) return;
-    sb.auth.getUser().then(({ data }) => {
-      setUser(data.user);
-      setLoading(false);
-    });
-    const { data } = sb.auth.onAuthStateChange((_e, session) => setUser(session?.user ?? null));
+    sb.auth.getUser().then(({ data }) => setState({ user: data.user, checked: true }));
+    const { data } = sb.auth.onAuthStateChange((_e, session) => setState({ user: session?.user ?? null, checked: true }));
     return () => data.subscription.unsubscribe();
-  }, []);
-  return { user, loading };
+  }, [enabled]);
+  return { user: state.user, loading: enabled !== false && !state.checked };
 }
 
 export async function sendMagicLink(email: string): Promise<string | null> {
   const sb = supabase();
   if (!sb) return "Sign-in isn't set up on this site.";
   const { error } = await sb.auth.signInWithOtp({ email, options: { emailRedirectTo: `${window.location.origin}/settings` } });
-  return error?.message ?? null;
+  if (!error) return null;
+  if (error.code === "email_address_not_authorized") return "Sign-in emails aren't open to everyone yet. Your map is still saved in this browser; use Export in Settings to back it up.";
+  if (error.code === "over_email_send_rate_limit" || error.status === 429) return "Too many sign-in emails were sent just now. Please try again in an hour.";
+  return error.message;
 }
 
 export async function signOut() {

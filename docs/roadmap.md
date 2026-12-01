@@ -14,7 +14,7 @@ Released 2026-11-30. Everything in the [PRD](prd.md) feature list, F1 to F34:
 - Sharing: share image (post and story), share link, compare with a friend.
 - Guest-first storage, export, import, clear.
 - Installable PWA with offline support, keyboard and screen-reader routes, 249 static SEO country pages.
-- Built but dormant: Supabase sign-in, sync and public profiles. PostHog analytics is on.
+- Sign-in, sync and public profiles are on (sign-in emails reach Supabase team members only until custom SMTP is set up). PostHog analytics is on.
 
 ## v1.1: switch on and close gaps
 
@@ -22,7 +22,7 @@ Released 2026-11-30. Everything in the [PRD](prd.md) feature list, F1 to F34:
 
 | Item | Notes |
 | --- | --- |
-| Turn on Supabase sync and public profiles | Free a Supabase project slot or upgrade, create the project, apply the migration, set env vars. Runbook in [deployment](deployment.md#enable-accounts-and-sync-supabase). Then run the sign-in and sync items in the [manual checklist](test-plan.md#manual-checklist). |
+| ~~Turn on Supabase sync and public profiles~~ | Done 2026-12-01. Remaining before launch: custom SMTP so anyone can get a sign-in link, and the Site URL and redirect settings (see [deployment](deployment.md#owner-steps-in-the-supabase-dashboard)). |
 | ~~Turn on PostHog analytics~~ | Done 2026-12-01: own PostHog project, key built in for the production host, privacy page updated. Next: a dashboard for the PRD metrics. |
 | Custom domain | Add it in Vercel, set `NEXT_PUBLIC_SITE_URL`, add it to Supabase Auth URLs. The share image footer picks up the new host automatically. |
 | Legal review | Have `/privacy` and `/terms` reviewed; confirm the GitHub repository is an acceptable contact route for removing sign-in records. |

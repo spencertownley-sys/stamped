@@ -11,7 +11,7 @@ All variables are optional. Every `NEXT_PUBLIC_` variable is inlined into the Ja
 | Variable | Example | Used by | Effect when unset |
 | --- | --- | --- | --- |
 | `NEXT_PUBLIC_SITE_URL` | `https://stamped-murex.vercel.app` | `src/lib/site.ts`: `metadataBase`, sitemap, robots | Falls back to `https://$VERCEL_PROJECT_PRODUCTION_URL` (set automatically by Vercel), then `http://localhost:3000` |
-| `NEXT_PUBLIC_SUPABASE_URL` | `https://<project-ref>.supabase.co` | `src/lib/sync.ts` | Sign-in, sync and public profiles are off |
+| `NEXT_PUBLIC_SUPABASE_URL` | `https://<project-ref>.supabase.co` | `src/lib/sync.ts` | The built-in production project is used on `stamped-murex.vercel.app`; everywhere else sign-in, sync and public profiles are off |
 | `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` | `sb_publishable_…` | `src/lib/sync.ts` | Same; both Supabase variables must be set |
 | `NEXT_PUBLIC_POSTHOG_KEY` | `phc_…` | `src/lib/analytics.ts` | The built-in production key is used on `stamped-murex.vercel.app`; everywhere else analytics is off |
 | `NEXT_PUBLIC_POSTHOG_HOST` | `https://eu.i.posthog.com` | `src/lib/analytics.ts` | `https://us.i.posthog.com` |
@@ -42,22 +42,22 @@ Run the browser suite against the live site: `E2E_BASE_URL=https://stamped-murex
 - Share dialog link starts with the production origin and opens at `/p#…`.
 - In DevTools → Application, the service worker `sw.js` is active.
 
-## Enable accounts and sync (Supabase)
+## Accounts and sync (Supabase), on since 2026-12-01
 
-The code and migration are ready (see [decision D-02](decision-log.md)). The project could not be created during the build because the owner's free Supabase plan already had its 2 active projects.
+- **Where:** Supabase project `stamped` (ref `ftrigzikwmmpvywqirky`, us-west-1) in the owner's organization. The free plan allows two active projects, so the owner's TaskParty project was paused to make room (its data is kept; restore it from the Supabase dashboard, which needs a free slot again).
+- **Schema:** `supabase/migrations/20261130000000_init.sql`, applied as migration `init`: `profiles`, `travel_data`, row-level security so each person reads and writes only their own rows, explicit grants (no table access for `anon`), and `public_travel_record(username)`, which returns only statuses for public profiles. Supabase's security advisor flags that function as callable by everyone; that is intended, and it never returns notes, ratings, years or trips.
+- **How it is switched on:** the project URL and publishable key are built into `src/lib/sync.ts` and used only on `stamped-murex.vercel.app` (`supabaseConfig(host)`), so local development, previews and forks stay guest-only. Both values are public by design; row-level security protects the data. `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` override them on any host.
+- **Verified 2026-12-01** with a temporary test account (since deleted): sign-in, push and pull of a record, profile save, writing another person's profile refused, public profile returns statuses only, anonymous table reads refused, "Delete account data" removes both rows.
 
-1. **Free a project slot or upgrade.** Pause or delete one of the existing free projects, or upgrade the Supabase organisation to a paid plan.
-2. **Create the project.** Choose a region close to most users and save the database password somewhere safe.
-3. **Apply the migration.** In the SQL editor, run the contents of `supabase/migrations/20261130000000_init.sql`; or with the Supabase CLI, `supabase link --project-ref <ref>` then `supabase db push`. This creates `profiles`, `travel_data`, their row-level security policies and the `public_travel_record` function.
-4. **Configure Auth.**
-   - Authentication → Sign In / Providers: Email enabled (magic link is the default email sign-in).
-   - Authentication → URL Configuration: Site URL = `<site>` (for example `https://stamped-murex.vercel.app`). Redirect URLs: add `<site>/settings`. The app sends `emailRedirectTo: <current origin>/settings`, so also add `http://localhost:3000/settings` for local development and a pattern for preview deployments if you want sign-in to work there.
-   - Optionally set up custom SMTP: Supabase's built-in email sender has a low hourly limit.
-5. **Add the environment variables** in Vercel (Production, and Preview if wanted): `NEXT_PUBLIC_SUPABASE_URL` (Project Settings → Data API) and `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` (Project Settings → API Keys, the publishable key).
-6. **Redeploy** (Deployments → Redeploy, or push a commit).
-7. **Verify** with the "Accounts" section of the [manual checklist](test-plan.md#manual-checklist): magic link sign-in returns to `/settings`, guest data uploads to an empty account, the header shows "Synced", a second device pulls the record, a public profile at `/u/<username>` shows statuses only, and "Delete account data" removes the person's rows.
-8. Run the Supabase security and performance advisors and fix any findings.
-9. Update `/privacy` if needed and get it reviewed (see [privacy and terms](privacy-and-terms.md)).
+### Owner steps in the Supabase dashboard
+
+These cannot be done from the build environment:
+
+1. **Authentication → URL Configuration.** Site URL: `https://stamped-murex.vercel.app`. Redirect URLs: add `https://stamped-murex.vercel.app/**`. Without this, the sign-in link sends people to `http://localhost:3000`.
+2. **Custom SMTP (needed before launch).** Supabase's built-in email sends sign-in links only to members of the Supabase team, and only a few per hour. Everyone else gets "Sign-in emails aren't open to everyone yet" in Settings. Set up an email provider (for example Resend, Postmark or Amazon SES) under Authentication → Emails → SMTP Settings, then raise the email rate limit under Authentication → Rate Limits.
+3. Optional: edit the "Magic Link" email template to say Stamped.
+
+The sign-in link uses PKCE, so it must be opened in the same browser that asked for it.
 
 ## Analytics (PostHog), on since 2026-12-01
 

@@ -16,7 +16,7 @@ Live: https://stamped-murex.vercel.app
 - **Country guides.** 249 static pages with facts, best months, a signature dish and neighbours.
 - **Works everywhere.** Installable PWA that works offline, full keyboard and screen-reader routes, light and dark themes.
 - **Privacy-friendly analytics** (PostHog) on the production site: anonymous, cookie-free, no profiles or replays.
-- **Optional, off by default:** sign-in and sync with public profiles (Supabase), switched on with environment variables.
+- **Optional accounts** (Supabase): email sign-in to sync across devices and share a public profile. Guests never need one.
 
 ## Quick start
 

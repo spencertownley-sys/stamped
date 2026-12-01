@@ -6,7 +6,7 @@ import { useHash, useHydrated, useUi } from "@/lib/hooks";
 import { useStore } from "@/lib/store";
 import { COUNTRIES, BY_ID } from "@/lib/places";
 import { decode, payloadEntries } from "@/lib/share";
-import { publicProfile, syncEnabled } from "@/lib/sync";
+import { isSyncEnabled, publicProfile, useSyncEnabled } from "@/lib/sync";
 import type { Entry } from "@/lib/types";
 import { track } from "@/lib/analytics";
 
@@ -38,6 +38,7 @@ export default function Compare() {
   const [input, setInput] = useState("");
   const [loaded, setFriend] = useState<{ name: string; entries: Record<string, Entry> } | null>(null);
   const hash = useHash();
+  const syncOn = useSyncEnabled();
   const fromHash = hash ? decode(hash) : null;
   const friend = loaded ?? (fromHash ? { name: fromHash.n || "Your friend", entries: payloadEntries(fromHash) } : null);
   const [err, setErr] = useState("");
@@ -54,7 +55,7 @@ export default function Compare() {
       return;
     }
     const username = v.replace(/^.*\/u\//, "").replace(/^@/, "");
-    if (syncEnabled && /^[a-z0-9_]{3,24}$/i.test(username)) {
+    if (isSyncEnabled() && /^[a-z0-9_]{3,24}$/i.test(username)) {
       const r = await publicProfile(username);
       if (r) {
         setFriend({ name: r.profile.display_name || r.profile.username || username, entries: r.data.entries });
@@ -91,7 +92,7 @@ export default function Compare() {
         }}
       >
         <label htmlFor="cmp" className="label">
-          Paste your friend&apos;s Stamped share link{syncEnabled ? " or username" : ""}
+          Paste your friend&apos;s Stamped share link{syncOn ? " or username" : ""}
         </label>
         <div className="flex flex-wrap gap-2">
           <input id="cmp" className="field flex-1" value={input} onChange={(e) => setInput(e.target.value)} placeholder="https://…/p#…" />
