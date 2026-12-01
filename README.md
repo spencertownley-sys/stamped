@@ -2,7 +2,7 @@
 
 Count the countries you've been to. Tap a map, tick a list, swipe through cards or spin a globe, and watch your passport fill with stamps. Free, no sign-up, and your map stays on your device.
 
-Live: https://stamped-country-counter.vercel.app (the intended Vercel project; see [first deploy](docs/deployment.md#first-deploy))
+Live: https://stamped-murex.vercel.app
 
 ## What it does
 

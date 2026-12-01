@@ -25,6 +25,7 @@ npm run build && npm run e2e   # end-to-end tests against a production build
 
 - `playwright.config.ts` starts `npx next start -p 3200` and tests against `http://localhost:3200`. It reuses a server already running on port 3200, so you can start one yourself.
 - Playwright needs Chromium: `npx playwright install chromium`. To use a Chromium that is already installed instead, set `PW_CHROMIUM_PATH` to its executable; the config passes it as `launchOptions.executablePath` for both projects.
+- Run the same suite against a deployed site with `E2E_BASE_URL=https://stamped-murex.vercel.app npm run e2e` (no local server is started). It passed against production on 2026-12-01, along with an offline check: after one visit, the home map and checklist load with the network off.
 - Run one project with `npm run e2e -- --project=phone`, or one test with `npm run e2e -- -g "swipe"`.
 - The e2e suite runs against a production build because the service worker, prerendering and static country pages only behave as in production there.
 

@@ -2,7 +2,7 @@
 
 Stamped deploys to Vercel as a standard Next.js project. With no environment variables set it runs fully as a guest app. Accounts (Supabase) and analytics (PostHog) switch on by adding environment variables and redeploying.
 
-Production URL: https://stamped-country-counter.vercel.app (the intended Vercel project name; it goes live once the project is imported, see [first deploy](#first-deploy)).
+Production URL: https://stamped-murex.vercel.app (Vercel project `stamped` in the `spencer-s-projects18` team, deploying `main` of `spencertownley-sys/stamped`).
 
 ## Environment variables
 
@@ -10,7 +10,7 @@ All variables are optional. Every `NEXT_PUBLIC_` variable is inlined into the Ja
 
 | Variable | Example | Used by | Effect when unset |
 | --- | --- | --- | --- |
-| `NEXT_PUBLIC_SITE_URL` | `https://stamped-country-counter.vercel.app` | `src/lib/site.ts`: `metadataBase`, sitemap, robots | Falls back to `https://$VERCEL_PROJECT_PRODUCTION_URL` (set automatically by Vercel), then `http://localhost:3000` |
+| `NEXT_PUBLIC_SITE_URL` | `https://stamped-murex.vercel.app` | `src/lib/site.ts`: `metadataBase`, sitemap, robots | Falls back to `https://$VERCEL_PROJECT_PRODUCTION_URL` (set automatically by Vercel), then `http://localhost:3000` |
 | `NEXT_PUBLIC_SUPABASE_URL` | `https://<project-ref>.supabase.co` | `src/lib/sync.ts` | Sign-in, sync and public profiles are off |
 | `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` | `sb_publishable_…` | `src/lib/sync.ts` | Same; both Supabase variables must be set |
 | `NEXT_PUBLIC_POSTHOG_KEY` | `phc_…` | `src/lib/analytics.ts` | Analytics is off |
@@ -21,18 +21,20 @@ All variables are optional. Every `NEXT_PUBLIC_` variable is inlined into the Ja
 
 ## First deploy
 
-The build environment could not do these steps itself: its Vercel connection cannot create projects, and it is not allowed to create GitHub repositories. Do them once by hand:
+Done on 2026-12-01; kept here for rebuilding the setup from scratch. The build environment could not do these steps itself: its Vercel connection cannot create projects, and it is not allowed to create GitHub repositories.
 
 1. **Create the repository.** On GitHub, create an empty **public** repository `spencertownley-sys/stamped` (no README, licence or .gitignore, since the project already has them). This is the URL in `REPO_URL` (`src/lib/site.ts`) and the footer's "Source code" link.
 2. **Push `main`.** From the project folder: `git remote add origin https://github.com/spencertownley-sys/stamped.git` then `git push -u origin main`.
 3. **Import into Vercel.** Go to https://vercel.com/new, import the repository, choose the Next.js framework preset and keep the default build settings (`npm install` with `.npmrc` setting `legacy-peer-deps=true`, `npm run build`). No environment variables are needed.
-4. **Name the project `stamped-country-counter`.** The live URL in the README, https://stamped-country-counter.vercel.app, is the intended project name; it only exists once the project is imported under that name. If the name is taken, use another and update the README and `NEXT_PUBLIC_SITE_URL`.
+4. **Give it a public production domain.** `stamped.vercel.app` belongs to someone else, so the project uses `stamped-murex.vercel.app` (Settings → Domains). Team-scoped URLs such as `stamped-spencer-s-projects18.vercel.app` sit behind Vercel Deployment Protection and ask visitors to log in; the production domain is public. If the domain changes, update the README (sitemap and metadata follow `VERCEL_PROJECT_PRODUCTION_URL` automatically).
 5. Set the Node.js version to 22 (Settings → General) to match CI, and redeploy if it changed.
 6. Optionally set `NEXT_PUBLIC_SITE_URL` to the production URL. Without it, Vercel's `VERCEL_PROJECT_PRODUCTION_URL` is used.
 
 From then on, pushes to `main` deploy to production and pull requests get preview deployments.
 
 ### Smoke test after each production deploy
+
+Run the browser suite against the live site: `E2E_BASE_URL=https://stamped-murex.vercel.app npm run e2e`. Then check by hand:
 
 - `/` loads, a country can be marked, and the count persists after reload.
 - `/countries/iceland` renders server-side (view source contains "Best time to visit Iceland").
@@ -49,7 +51,7 @@ The code and migration are ready (see [decision D-02](decision-log.md)). The pro
 3. **Apply the migration.** In the SQL editor, run the contents of `supabase/migrations/20261130000000_init.sql`; or with the Supabase CLI, `supabase link --project-ref <ref>` then `supabase db push`. This creates `profiles`, `travel_data`, their row-level security policies and the `public_travel_record` function.
 4. **Configure Auth.**
    - Authentication → Sign In / Providers: Email enabled (magic link is the default email sign-in).
-   - Authentication → URL Configuration: Site URL = `<site>` (for example `https://stamped-country-counter.vercel.app`). Redirect URLs: add `<site>/settings`. The app sends `emailRedirectTo: <current origin>/settings`, so also add `http://localhost:3000/settings` for local development and a pattern for preview deployments if you want sign-in to work there.
+   - Authentication → URL Configuration: Site URL = `<site>` (for example `https://stamped-murex.vercel.app`). Redirect URLs: add `<site>/settings`. The app sends `emailRedirectTo: <current origin>/settings`, so also add `http://localhost:3000/settings` for local development and a pattern for preview deployments if you want sign-in to work there.
    - Optionally set up custom SMTP: Supabase's built-in email sender has a low hourly limit.
 5. **Add the environment variables** in Vercel (Production, and Preview if wanted): `NEXT_PUBLIC_SUPABASE_URL` (Project Settings → Data API) and `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` (Project Settings → API Keys, the publishable key).
 6. **Redeploy** (Deployments → Redeploy, or push a commit).

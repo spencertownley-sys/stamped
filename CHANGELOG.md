@@ -4,6 +4,12 @@ All notable changes to Stamped are recorded here. The format follows [Keep a Cha
 
 ## Unreleased
 
+- Live at https://stamped-murex.vercel.app.
+- `E2E_BASE_URL` runs the Playwright suite against a deployed site.
+- CI generates Next.js route types (`next typegen`) before type-checking.
+
+## Unreleased
+
 Nothing yet.
 
 ## 0.1.0 — 2026-11-30
