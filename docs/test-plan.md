@@ -124,7 +124,7 @@ Run before a release and after changes to the areas listed. Use a phone (or a 39
 - [ ] Sign out.
 - [ ] Delete account data asks for a second press ("Yes, delete synced data"); after it, the `travel_data` and `profiles` rows are gone in Supabase, the person is signed out, and the map in the browser is unchanged.
 
-### Analytics (only when PostHog is configured)
+### Analytics (production host, or when a key is set)
 
 - [ ] Events arrive in PostHog with no person profile and no cookies set: `mark` (with `status`) from the list, map, globe and swipe deck; `share_image`, `share_link_copied`, `data_export`.
 - [ ] With Do Not Track on, no requests go to PostHog.

@@ -15,7 +15,8 @@ Live: https://stamped-murex.vercel.app
 - **Sharing.** A share image (post or story size), a share link that carries your map in the URL fragment, and a side-by-side compare with a friend.
 - **Country guides.** 249 static pages with facts, best months, a signature dish and neighbours.
 - **Works everywhere.** Installable PWA that works offline, full keyboard and screen-reader routes, light and dark themes.
-- **Optional extras, off by default.** Sign-in and sync with public profiles (Supabase), and privacy-friendly analytics (PostHog). Both switch on with environment variables.
+- **Privacy-friendly analytics** (PostHog) on the production site: anonymous, cookie-free, no profiles or replays.
+- **Optional, off by default:** sign-in and sync with public profiles (Supabase), switched on with environment variables.
 
 ## Quick start
 
@@ -51,7 +52,7 @@ All optional. See `.env.example` and [docs/deployment.md](docs/deployment.md).
 | --- | --- |
 | `NEXT_PUBLIC_SITE_URL` | Canonical URL for metadata and the sitemap (defaults to the Vercel production URL) |
 | `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` | Turn on sign-in, sync and public profiles (apply `supabase/migrations` first) |
-| `NEXT_PUBLIC_POSTHOG_KEY`, `NEXT_PUBLIC_POSTHOG_HOST` | Turn on analytics (host defaults to `https://us.i.posthog.com`) |
+| `NEXT_PUBLIC_POSTHOG_KEY`, `NEXT_PUBLIC_POSTHOG_HOST` | Override the analytics project (the production site has a built-in key; host defaults to `https://us.i.posthog.com`) |
 
 ## Project structure
 

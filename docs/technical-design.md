@@ -49,7 +49,7 @@ flowchart LR
   VERCEL["Vercel CDN"] --> SW --> SHELL
   PAGES --> VERCEL
   STORE <-->|"sync.ts pull / push<br/>only if Supabase env set"| SUPA[("Supabase<br/>Auth + Postgres")]
-  VIEWS -->|"track()<br/>only if PostHog key set"| PH[("PostHog")]
+  VIEWS -->|"track()<br/>production host or key set"| PH[("PostHog")]
 ```
 
 ### Request flow
@@ -244,7 +244,7 @@ Some places have more than one feature with the same id (Somalia and Somaliland,
 
 ## Analytics
 
-`src/lib/analytics.ts`. `initAnalytics()` runs once from `AppShell` and does nothing unless `NEXT_PUBLIC_POSTHOG_KEY` is set and `navigator.doNotTrack` is not `"1"`. PostHog options: `persistence: "memory"`, `person_profiles: "never"`, `disable_session_recording: true`, `autocapture: false`, `capture_pageview: "history_change"`, `capture_pageleave: false`, `ip: false`, `respect_dnt: true`. Host defaults to `https://us.i.posthog.com`.
+`src/lib/analytics.ts`. `initAnalytics()` runs once from `AppShell`. It picks a key with `analyticsKey(host)`: `NEXT_PUBLIC_POSTHOG_KEY` if set, otherwise the built-in key of the production PostHog project, but only on `stamped-murex.vercel.app`. It does nothing without a key or when `navigator.doNotTrack` is `"1"`. PostHog options: `persistence: "memory"`, `person_profiles: "never"`, `disable_session_recording: true`, `disable_surveys: true`, `autocapture: false`, `capture_pageview: "history_change"`, `capture_pageleave: false`, `ip: false`, `respect_dnt: true`. Host defaults to `https://us.i.posthog.com`.
 
 `track(event, props)` is a no-op until initialised. Events in the code:
 

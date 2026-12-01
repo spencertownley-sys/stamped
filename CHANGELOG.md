@@ -5,6 +5,7 @@ All notable changes to Stamped are recorded here. The format follows [Keep a Cha
 ## Unreleased
 
 - Live at https://stamped-murex.vercel.app.
+- Analytics on: anonymous PostHog events from the production site only (own project, IPs discarded, no cookies, profiles or replays). Privacy page updated.
 - `E2E_BASE_URL` runs the Playwright suite against a deployed site.
 - CI generates Next.js route types (`next typegen`) before type-checking.
 

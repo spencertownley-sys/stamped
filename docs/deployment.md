@@ -13,7 +13,7 @@ All variables are optional. Every `NEXT_PUBLIC_` variable is inlined into the Ja
 | `NEXT_PUBLIC_SITE_URL` | `https://stamped-murex.vercel.app` | `src/lib/site.ts`: `metadataBase`, sitemap, robots | Falls back to `https://$VERCEL_PROJECT_PRODUCTION_URL` (set automatically by Vercel), then `http://localhost:3000` |
 | `NEXT_PUBLIC_SUPABASE_URL` | `https://<project-ref>.supabase.co` | `src/lib/sync.ts` | Sign-in, sync and public profiles are off |
 | `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` | `sb_publishable_…` | `src/lib/sync.ts` | Same; both Supabase variables must be set |
-| `NEXT_PUBLIC_POSTHOG_KEY` | `phc_…` | `src/lib/analytics.ts` | Analytics is off |
+| `NEXT_PUBLIC_POSTHOG_KEY` | `phc_…` | `src/lib/analytics.ts` | The built-in production key is used on `stamped-murex.vercel.app`; everywhere else analytics is off |
 | `NEXT_PUBLIC_POSTHOG_HOST` | `https://eu.i.posthog.com` | `src/lib/analytics.ts` | `https://us.i.posthog.com` |
 | `VERCEL_PROJECT_PRODUCTION_URL` | (set by Vercel) | `src/lib/site.ts` | |
 
@@ -59,14 +59,13 @@ The code and migration are ready (see [decision D-02](decision-log.md)). The pro
 8. Run the Supabase security and performance advisors and fix any findings.
 9. Update `/privacy` if needed and get it reviewed (see [privacy and terms](privacy-and-terms.md)).
 
-## Enable analytics (PostHog)
+## Analytics (PostHog), on since 2026-12-01
 
-1. Create a PostHog project (US or EU cloud).
-2. Copy the project API key.
-3. In Vercel, set `NEXT_PUBLIC_POSTHOG_KEY`, and `NEXT_PUBLIC_POSTHOG_HOST` if the project is on EU cloud (`https://eu.i.posthog.com`).
-4. Redeploy.
-5. Verify: visit the site with Do Not Track off and confirm page views and a `mark` event (mark any place) arrive; confirm no cookies are set and no person profiles are created; with Do Not Track on, confirm no requests go to PostHog.
-6. Update the analytics paragraph on `/privacy`.
+- **Where:** PostHog US cloud, organization "Stamped", project "Stamped" (id 780464). It has its own organization because the free plan allows one project per organization and the owner's other app uses theirs.
+- **How it is switched on:** the project API key is built into `src/lib/analytics.ts` and used only when the page is served from `stamped-murex.vercel.app`, so local development, preview deployments and forks send nothing. (The Vercel connection used to build the app could not see the project, so the key could not be set as an environment variable.) Project keys are public by design: they can send events but not read data.
+- **Override:** setting `NEXT_PUBLIC_POSTHOG_KEY` (and `NEXT_PUBLIC_POSTHOG_HOST` for EU cloud) in Vercel takes precedence on any host. If the production domain changes, update `PRODUCTION_HOST` in `src/lib/analytics.ts` or set the variable.
+- **Project settings** match the client: IP addresses discarded (`anonymize_ips`), autocapture off, session replay, console logs, performance capture, heatmaps, surveys and exception capture off; authorized URL `https://stamped-murex.vercel.app`; timezone America/Los_Angeles.
+- **Verify** after changes: visit the site with Do Not Track off and confirm a `$pageview` and a `mark` event (mark any place) arrive in the Stamped project; confirm no cookies or local-storage keys from PostHog are set; with Do Not Track on, confirm no requests go to PostHog.
 
 The configuration (memory persistence, no person profiles, no session recording, no autocapture, DNT respected) lives in `src/lib/analytics.ts`; do not change it in PostHog project settings alone.
 

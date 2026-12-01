@@ -105,3 +105,12 @@ describe("map geometry", () => {
     }
   });
 });
+
+describe("analytics", () => {
+  it("sends events only from the production host unless a key is configured", async () => {
+    const { analyticsKey } = await import("./analytics");
+    expect(analyticsKey("stamped-murex.vercel.app")).toMatch(/^phc_/);
+    expect(analyticsKey("localhost:3000")).toBeUndefined();
+    expect(analyticsKey("stamped-git-main-spencer-s-projects18.vercel.app")).toBeUndefined();
+  });
+});

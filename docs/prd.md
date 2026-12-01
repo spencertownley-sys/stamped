@@ -54,7 +54,7 @@ Stamped makes the count quick, fair and personal: one clear definition of a coun
 | Performance | Lighthouse 90+ on mobile (performance, accessibility, best practices, SEO) | Lighthouse mobile run against the production URL | Not automated. Run manually (see [test plan](test-plan.md)). |
 | Speed to log | A person can log 20 countries in under 60 seconds | Timed manual test on the list view and the swipe deck | Manual check (see [test plan](test-plan.md)). |
 
-Analytics stays off until `NEXT_PUBLIC_POSTHOG_KEY` is set (see [deployment](deployment.md#enable-analytics-posthog)).
+Analytics is on for the production site in its own PostHog project (see [deployment](deployment.md#analytics-posthog-on-since-2026-12-01)).
 
 ## Feature list and acceptance criteria
 
@@ -253,7 +253,7 @@ Feature IDs are used in the [test plan](test-plan.md) acceptance mapping.
 
 **F32. Privacy-friendly analytics** — dormant until configured
 
-- PostHog loads only when a key is set and Do Not Track is off; no cookies, no person profiles, no session recording, no autocapture. Events carry no country lists, notes or names.
+- PostHog loads only on the production host (or when a key is set) and when Do Not Track is off; no cookies, no person profiles, no session recording, no autocapture. Events carry no country lists, notes or names.
 
 **F33. SEO country pages**
 

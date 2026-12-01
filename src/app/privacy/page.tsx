@@ -5,7 +5,7 @@ export const metadata: Metadata = { title: "Privacy", description: "What Stamped
 
 export default function Page() {
   return (
-    <Prose title="Privacy" updated="30 November 2026">
+    <Prose title="Privacy" updated="1 December 2026">
       <p>This is a plain-language draft. Have it reviewed before relying on it for legal compliance.</p>
       <h2>Without an account</h2>
       <p>Your map, notes, ratings, trips and settings are saved only in your browser&apos;s local storage on this device. We don&apos;t receive them. Clearing your browser data deletes them, so export a backup from Settings if you want to keep one.</p>
@@ -14,7 +14,7 @@ export default function Page() {
       <h2>With an account (optional)</h2>
       <p>If you sign in with your email, we store your email address and a copy of your travel data in our database (Supabase) so you can use it on other devices. If you turn on a public profile, your username, display name and map become visible to anyone with the link; notes stay private. You can delete your synced map and profile at any time with Delete account data in Settings. To have your sign-in record removed as well, contact the site owner through the project&apos;s GitHub repository.</p>
       <h2>Analytics</h2>
-      <p>We may count anonymous events such as &ldquo;a share image was downloaded&rdquo; using PostHog, set up without cookies, without personal profiles, without session recording and with Do Not Track respected. Events never include the countries you&apos;ve visited, notes or names.</p>
+      <p>We count anonymous page views and a few events, such as &ldquo;a place was marked visited&rdquo; or &ldquo;a share image was downloaded&rdquo;, using PostHog (US cloud). It runs without cookies or local storage, without personal profiles, without session recording or click tracking, and IP addresses are discarded. If your browser sends Do Not Track, nothing is sent. Events never include which countries you&apos;ve visited, your notes or your name.</p>
       <h2>Hosting</h2>
       <p>The site is hosted on Vercel, which processes standard request logs (such as IP address and browser type) to serve pages and protect against abuse.</p>
     </Prose>
