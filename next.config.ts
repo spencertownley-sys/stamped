@@ -1,6 +1,19 @@
 import type { NextConfig } from "next";
 
+// Baseline hardening headers. HSTS is already sent by Vercel. A Content-Security-Policy is left for a
+// tested follow-up (it needs the Supabase and PostHog hosts).
+const securityHeaders = [
+  { key: "X-Content-Type-Options", value: "nosniff" },
+  { key: "X-Frame-Options", value: "DENY" },
+  { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
+  { key: "Permissions-Policy", value: "camera=(), microphone=(), geolocation=()" },
+];
+
 const nextConfig: NextConfig = {
+  poweredByHeader: false,
+  async headers() {
+    return [{ source: "/:path*", headers: securityHeaders }];
+  },
   /* config options here */
   cacheComponents: true,
   partialPrefetching: true,
