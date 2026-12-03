@@ -1,5 +1,5 @@
 "use client";
-import posthog from "posthog-js";
+import posthog, { type BeforeSendFn } from "posthog-js";
 
 /**
  * The production site's PostHog project ("Stamped", project 780464). Project API keys are public by
@@ -16,10 +16,43 @@ export function analyticsKey(host: string): string | undefined {
   return process.env.NEXT_PUBLIC_POSTHOG_KEY || (host === PRODUCTION_HOST ? PRODUCTION_KEY : undefined);
 }
 
+/** Matches absolute URLs and root-relative paths, which is how PostHog stores page locations. */
+const URL_LIKE = /^(https?:\/\/|\/)/;
+/** Query parameters that must never leave the browser (the Supabase PKCE sign-in code). */
+const SECRET_PARAMS = /([?&])(code|token|token_hash)=[^&#]*&?/g;
+
+/**
+ * Removes personal data from a URL before it is sent: the # fragment (share links carry a name, home
+ * country and country lists there), public profile usernames in /u/<name>, and sign-in codes.
+ */
+export function sanitizeUrl(value: string): string {
+  if (!URL_LIKE.test(value)) return value;
+  const hash = value.indexOf("#");
+  let out = hash === -1 ? value : value.slice(0, hash);
+  out = out.replace(/\/u\/[^/?]+/, "/u/[username]");
+  out = out.replace(SECRET_PARAMS, "$1").replace(/[?&]$/, "");
+  return out;
+}
+
+function sanitizeProps(props: Record<string, unknown> | undefined) {
+  if (!props) return;
+  for (const [k, v] of Object.entries(props)) if (typeof v === "string") props[k] = sanitizeUrl(v);
+}
+
+/** PostHog `before_send` hook: scrubs every URL-like property, including $current_url, $pathname and $referrer. */
+export const sanitizeEvent: BeforeSendFn = (event) => {
+  if (!event) return event;
+  sanitizeProps(event.properties);
+  sanitizeProps(event.$set);
+  sanitizeProps(event.$set_once);
+  return event;
+};
+
 /**
  * Privacy-friendly analytics: no cookies or local storage (memory persistence), no person profiles,
  * no session recording, no autocapture, IPs discarded, and Do Not Track is respected.
- * Events never include country lists, notes or names.
+ * Events never include country lists, notes or names: `sanitizeEvent` strips share-link fragments and
+ * profile usernames from every URL before it leaves the browser.
  */
 export function initAnalytics() {
   if (started || typeof window === "undefined") return;
@@ -37,6 +70,7 @@ export function initAnalytics() {
     capture_pageleave: false,
     ip: false,
     respect_dnt: true,
+    before_send: sanitizeEvent,
   });
 }
 

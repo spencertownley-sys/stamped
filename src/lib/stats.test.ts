@@ -113,6 +113,39 @@ describe("analytics", () => {
     expect(analyticsKey("localhost:3000")).toBeUndefined();
     expect(analyticsKey("stamped-git-main-spencer-s-projects18.vercel.app")).toBeUndefined();
   });
+
+  it("never sends share-link fragments, profile usernames or sign-in codes", async () => {
+    const { sanitizeEvent, sanitizeUrl } = await import("./analytics");
+    expect(sanitizeUrl("https://stamped-murex.vercel.app/p#N4IgdghgtgpiBcIDGAnAlgBwDYgL5A")).toBe("https://stamped-murex.vercel.app/p");
+    expect(sanitizeUrl("https://stamped-murex.vercel.app/compare#abc")).toBe("https://stamped-murex.vercel.app/compare");
+    expect(sanitizeUrl("https://stamped-murex.vercel.app/u/alice")).toBe("https://stamped-murex.vercel.app/u/[username]");
+    expect(sanitizeUrl("/u/alice")).toBe("/u/[username]");
+    expect(sanitizeUrl("https://stamped-murex.vercel.app/settings?code=abc123")).toBe("https://stamped-murex.vercel.app/settings");
+    expect(sanitizeUrl("https://stamped-murex.vercel.app/list?utm_source=x&code=abc")).toBe("https://stamped-murex.vercel.app/list?utm_source=x");
+    expect(sanitizeUrl("https://stamped-murex.vercel.app/countries/japan")).toBe("https://stamped-murex.vercel.app/countries/japan");
+    expect(sanitizeUrl("Chrome")).toBe("Chrome");
+
+    const event = {
+      uuid: "1",
+      event: "$pageview",
+      properties: {
+        $current_url: "https://stamped-murex.vercel.app/p#payload",
+        $pathname: "/u/alice",
+        $referrer: "https://stamped-murex.vercel.app/u/bob#x",
+        $browser: "Chrome",
+      },
+      $set_once: { $initial_current_url: "https://stamped-murex.vercel.app/p#payload" },
+    };
+    const out = sanitizeEvent(event as never);
+    expect(out?.properties).toMatchObject({
+      $current_url: "https://stamped-murex.vercel.app/p",
+      $pathname: "/u/[username]",
+      $referrer: "https://stamped-murex.vercel.app/u/[username]",
+      $browser: "Chrome",
+    });
+    expect(out?.$set_once).toEqual({ $initial_current_url: "https://stamped-murex.vercel.app/p" });
+    expect(JSON.stringify(out)).not.toContain("payload");
+  });
 });
 
 describe("accounts and sync", () => {

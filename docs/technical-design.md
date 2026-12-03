@@ -244,7 +244,7 @@ Some places have more than one feature with the same id (Somalia and Somaliland,
 
 ## Analytics
 
-`src/lib/analytics.ts`. `initAnalytics()` runs once from `AppShell`. It picks a key with `analyticsKey(host)`: `NEXT_PUBLIC_POSTHOG_KEY` if set, otherwise the built-in key of the production PostHog project, but only on `stamped-murex.vercel.app`. It does nothing without a key or when `navigator.doNotTrack` is `"1"`. PostHog options: `persistence: "memory"`, `person_profiles: "never"`, `disable_session_recording: true`, `disable_surveys: true`, `autocapture: false`, `capture_pageview: "history_change"`, `capture_pageleave: false`, `ip: false`, `respect_dnt: true`. Host defaults to `https://us.i.posthog.com`.
+`src/lib/analytics.ts`. `initAnalytics()` runs once from `AppShell`. It picks a key with `analyticsKey(host)`: `NEXT_PUBLIC_POSTHOG_KEY` if set, otherwise the built-in key of the production PostHog project, but only on `stamped-murex.vercel.app`. It does nothing without a key or when `navigator.doNotTrack` is `"1"`. PostHog options: `persistence: "memory"`, `person_profiles: "never"`, `disable_session_recording: true`, `disable_surveys: true`, `autocapture: false`, `capture_pageview: "history_change"`, `capture_pageleave: false`, `ip: false`, `respect_dnt: true`, `before_send: sanitizeEvent`. `sanitizeEvent` rewrites every URL-like property (`$current_url`, `$pathname`, `$referrer`, initial and previous page URLs) to drop the `#` fragment (share links carry a name, home country and country lists there), replace `/u/<name>` with `/u/[username]`, and remove sign-in `code`/`token` query parameters. Host defaults to `https://us.i.posthog.com`.
 
 `track(event, props)` is a no-op until initialised. Events in the code:
 
