@@ -14,6 +14,8 @@ const nextConfig: NextConfig = {
   async headers() {
     return [
       { source: "/:path*", headers: securityHeaders },
+      // Map outlines change only when the data is rebuilt: cache for a day, revalidate in the background.
+      { source: "/geo/:path*", headers: [{ key: "Cache-Control", value: "public, max-age=86400, stale-while-revalidate=604800" }] },
       // Public profiles: noindex even if a link is found (robots.txt also disallows /u/).
       { source: "/u/:path*", headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }] },
     ];
