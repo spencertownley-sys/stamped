@@ -51,6 +51,7 @@ All optional. See `.env.example` and [docs/deployment.md](docs/deployment.md).
 | Variable | Purpose |
 | --- | --- |
 | `NEXT_PUBLIC_SITE_URL` | Canonical URL for metadata and the sitemap (defaults to the Vercel production URL) |
+| `NEXT_PUBLIC_PRODUCTION_HOST` | Host name(s), comma-separated, where the built-in Supabase and PostHog projects switch on (defaults to `stamped-murex.vercel.app`). When moving to a custom domain, set it to both hosts, for example `stamped-murex.vercel.app,example.com`, and set `NEXT_PUBLIC_SITE_URL` to the new origin |
 | `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` | Turn on sign-in, sync and public profiles (apply `supabase/migrations` first) |
 | `NEXT_PUBLIC_POSTHOG_KEY`, `NEXT_PUBLIC_POSTHOG_HOST` | Override the analytics project (the production site has a built-in key; host defaults to `https://us.i.posthog.com`) |
 

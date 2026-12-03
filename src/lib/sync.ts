@@ -3,21 +3,21 @@ import { createClient, type SupabaseClient, type User } from "@supabase/supabase
 import { useEffect, useState, useSyncExternalStore } from "react";
 import { snapshot, useStore } from "./store";
 import type { AppData } from "./types";
+import { isProductionHost } from "./site";
 
 /**
  * The production site's Supabase project ("stamped"). The URL and publishable key are public by design:
  * row-level security decides what each signed-in person can read or write. They are used only on the
- * production host, so local development, previews and forks stay guest-only unless
- * NEXT_PUBLIC_SUPABASE_URL and NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY are set.
+ * production host (NEXT_PUBLIC_PRODUCTION_HOST, default stamped-murex.vercel.app), so local development,
+ * previews and forks stay guest-only unless NEXT_PUBLIC_SUPABASE_URL and NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY are set.
  */
-const PRODUCTION_HOST = "stamped-murex.vercel.app";
 const PRODUCTION = { url: "https://ftrigzikwmmpvywqirky.supabase.co", key: "sb_publishable_LCdqHkBp39G8gBTGoAB8QQ_JdUZ7QvP" };
 
 export function supabaseConfig(host: string): { url: string; key: string } | null {
   const url = process.env.NEXT_PUBLIC_SUPABASE_URL;
   const key = process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY;
   if (url && key) return { url, key };
-  return host === PRODUCTION_HOST ? PRODUCTION : null;
+  return isProductionHost(host) ? PRODUCTION : null;
 }
 
 /** Accounts are optional: everything works as a guest. */

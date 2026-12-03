@@ -154,4 +154,11 @@ describe("accounts and sync", () => {
     expect(supabaseConfig("stamped-murex.vercel.app")?.url).toMatch(/^https:\/\/.+\.supabase\.co$/);
     expect(supabaseConfig("localhost:3000")).toBeNull();
   });
+
+  it("treats NEXT_PUBLIC_PRODUCTION_HOST as the production host list, defaulting to the vercel.app host", async () => {
+    const { isProductionHost, PRODUCTION_HOSTS } = await import("./site");
+    expect(PRODUCTION_HOSTS).toEqual(["stamped-murex.vercel.app"]);
+    expect(isProductionHost("stamped-murex.vercel.app")).toBe(true);
+    expect(isProductionHost("localhost:3000")).toBe(false);
+  });
 });

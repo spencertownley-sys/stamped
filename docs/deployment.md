@@ -11,6 +11,7 @@ All variables are optional. Every `NEXT_PUBLIC_` variable is inlined into the Ja
 | Variable | Example | Used by | Effect when unset |
 | --- | --- | --- | --- |
 | `NEXT_PUBLIC_SITE_URL` | `https://stamped-murex.vercel.app` | `src/lib/site.ts`: `metadataBase`, sitemap, robots | Falls back to `https://$VERCEL_PROJECT_PRODUCTION_URL` (set automatically by Vercel), then `http://localhost:3000` |
+| `NEXT_PUBLIC_PRODUCTION_HOST` | `stamped-murex.vercel.app,example.com` | `src/lib/site.ts` (`isProductionHost`), used by `sync.ts` and `analytics.ts` | `stamped-murex.vercel.app`. Comma-separated host names where the built-in Supabase and PostHog projects switch on |
 | `NEXT_PUBLIC_SUPABASE_URL` | `https://<project-ref>.supabase.co` | `src/lib/sync.ts` | The built-in production project is used on `stamped-murex.vercel.app`; everywhere else sign-in, sync and public profiles are off |
 | `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` | `sb_publishable_…` | `src/lib/sync.ts` | Same; both Supabase variables must be set |
 | `NEXT_PUBLIC_POSTHOG_KEY` | `phc_…` | `src/lib/analytics.ts` | The built-in production key is used on `stamped-murex.vercel.app`; everywhere else analytics is off |
@@ -75,7 +76,7 @@ The configuration (memory persistence, no person profiles, no session recording,
 ## Custom domain
 
 1. Add the domain in Vercel → Settings → Domains and follow the DNS steps.
-2. Set `NEXT_PUBLIC_SITE_URL` to the new origin and redeploy.
+2. Set `NEXT_PUBLIC_SITE_URL` to the new origin and `NEXT_PUBLIC_PRODUCTION_HOST` to both hosts (`stamped-murex.vercel.app,<new host>`), then redeploy. Without the second variable, sign-in, sync and analytics stay off on the new domain.
 3. If Supabase is on, update the Auth Site URL and add `<new origin>/settings` to Redirect URLs.
 4. Share links made on the old domain keep working only while that domain still serves the app; keep the `vercel.app` domain active.
 
