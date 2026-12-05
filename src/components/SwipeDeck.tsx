@@ -203,6 +203,10 @@ export default function SwipeDeck() {
               Undo (Z)
             </button>
           </div>
+          {/* Screen readers hear the next card after each action (WCAG 4.1.3). */}
+          <p className="sr-only" role="status">
+            {hydrated ? (card ? `Next card: ${card.name}` : "Deck finished") : ""}
+          </p>
           <div className="paper-card p-4 text-[15px]">
             <p>
               <b className="tnum">{done}</b> of {pool.length} sorted in this deck, <b className="tnum">{queue.length}</b> to go.
