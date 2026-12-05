@@ -106,11 +106,14 @@ export default function TimelineReplay() {
         </section>
         <section className="paper-card p-4">
           <h2 className="text-2xl font-bold">New places per year</h2>
-          <div className="mt-3 flex h-32 items-end gap-[3px]" role="img" aria-label="Bar chart of new places by year">
+          <div className="mt-3 flex h-32 items-end gap-[3px]" role="group" aria-label="Bar chart of new places by year">
             {Array.from({ length: lastYear - first + 1 }, (_, i) => first + i).map((y) => {
               const n = dated.find((g) => g.year === y)?.ids.length ?? 0;
               return (
-                <button key={y} type="button" title={`${y}: ${n}`} aria-label={`${y}: ${n} new`} onClick={() => (setPlaying(false), setYear(y))} className="flex-1 rounded-t" style={{ height: `${(n / maxN) * 100}%`, minHeight: 2, background: y === cur ? "var(--gold)" : y < cur ? "var(--visited)" : "var(--line)" }} />
+                <button key={y} type="button" title={`${y}: ${n}`} aria-label={`${y}: ${n} new`} aria-pressed={y === cur} onClick={() => (setPlaying(false), setYear(y))} className="flex h-full flex-1 items-end">
+                  {/* The whole column is the target (WCAG 2.5.8); the bar inside shows the count. */}
+                  <span className="block w-full rounded-t" style={{ height: `${(n / maxN) * 100}%`, minHeight: 2, background: y === cur ? "var(--gold)" : y < cur ? "var(--visited)" : "var(--line)" }} />
+                </button>
               );
             })}
           </div>

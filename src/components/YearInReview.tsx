@@ -47,7 +47,7 @@ export default function YearInReview() {
           </select>
         </label>
       </PageTitle>
-      <ol className="-mx-[max(4vw,16px)] flex snap-x snap-mandatory gap-4 overflow-x-auto px-[max(4vw,16px)] pb-4" aria-label={`Your ${year} story`}>
+      <ol className="-mx-[max(4vw,16px)] flex snap-x snap-mandatory gap-4 overflow-x-auto px-[max(4vw,16px)] pb-4" aria-label={`Your ${year} story`} tabIndex={0}>
         {cards.map((c, i) => (
           <li key={c.k} className="paper-card guilloche flex h-[440px] w-[min(78vw,300px)] shrink-0 snap-center flex-col justify-between p-6">
             <span className="stamp-text text-sm text-ink-2">
