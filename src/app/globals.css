@@ -188,6 +188,12 @@ h3 {
   * {
     scroll-behavior: auto !important;
   }
+  /* Map fills, progress bars and the swipe card snap instead of sliding. */
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+  }
 }
 
 .sr-only-focusable:not(:focus) {
