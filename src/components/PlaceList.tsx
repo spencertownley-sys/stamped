@@ -3,6 +3,7 @@ import { useMemo, useState } from "react";
 import { CONTINENTS, COUNTRIES, TERRITORIES, US_STATES, CA_PROVINCES, flagOf } from "@/lib/places";
 import { useHydrated, useUi } from "@/lib/hooks";
 import { useStore } from "@/lib/store";
+import { rovingKeyDown } from "@/lib/a11y";
 import type { Place, Status } from "@/lib/types";
 import { PageTitle, ProgressBar, STATUS_META } from "./ui";
 
@@ -92,9 +93,9 @@ export default function PlaceList() {
         <p className="text-ink-2">Tap Been, Want or Lived. Tap a name for year, visits, rating and notes.</p>
       </PageTitle>
       <div className="sticky top-14 z-20 -mx-[max(4vw,16px)] grid gap-3 border-b border-line bg-paper/95 px-[max(4vw,16px)] py-3 backdrop-blur">
-        <div role="tablist" aria-label="What to count" className="flex gap-1 overflow-x-auto">
+        <div role="tablist" aria-label="What to count" className="flex gap-1 overflow-x-auto" onKeyDown={rovingKeyDown("tab")}>
           {SCOPES.filter((s) => s.id !== "territories" || showTerritories || scope === "territories").map((s) => (
-            <button key={s.id} role="tab" type="button" aria-selected={scope === s.id} onClick={() => setScope(s.id)} className={`shrink-0 rounded-lg px-3 py-2 font-semibold ${scope === s.id ? "bg-ink text-paper" : "hover:bg-paper-2"}`}>
+            <button key={s.id} id={`scope-tab-${s.id}`} role="tab" type="button" aria-selected={scope === s.id} aria-controls="scope-panel" tabIndex={scope === s.id ? 0 : -1} onClick={() => setScope(s.id)} className={`shrink-0 rounded-lg px-3 py-2 font-semibold ${scope === s.id ? "bg-ink text-paper" : "hover:bg-paper-2"}`}>
               {s.label} <span className="tnum text-sm opacity-75">{beenIn(s.list)}/{s.list.length}</span>
             </button>
           ))}
@@ -115,7 +116,7 @@ export default function PlaceList() {
           </label>
         </div>
       </div>
-      <div className="mt-4 grid gap-5 lg:grid-cols-2">
+      <div id="scope-panel" role="tabpanel" aria-labelledby={`scope-tab-${scope}`} className="mt-4 grid gap-5 lg:grid-cols-2">
         {groups.map((g) => (
           <section key={g.key} className="paper-card p-4" aria-labelledby={`g-${g.key}`}>
             <div className="flex items-baseline justify-between gap-3">
