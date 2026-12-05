@@ -2,7 +2,7 @@ import { expect, test } from "@playwright/test";
 
 test("marks a country from the list and the count updates everywhere", async ({ page }) => {
   await page.goto("/list");
-  await page.getByRole("button", { name: "Visited: France" }).click();
+  await page.getByRole("button", { name: "Been: France" }).click();
   await expect(page.getByRole("link", { name: /1 of 195 countries visited/ })).toBeVisible();
   await page.goto("/");
   await expect(page.getByRole("heading", { level: 1 })).toContainText("1 of 195 countries");
@@ -33,7 +33,7 @@ test("swipe deck responds to the keyboard", async ({ page }) => {
 
 test("share links round-trip into compare", async ({ page }) => {
   await page.goto("/list");
-  await page.getByRole("button", { name: "Visited: Peru" }).click();
+  await page.getByRole("button", { name: "Been: Peru" }).click();
   if ((page.viewportSize()?.width ?? 1000) < 640) {
     await page.getByRole("button", { name: "More" }).click();
     await page.getByRole("button", { name: "Share my map" }).click();

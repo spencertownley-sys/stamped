@@ -241,7 +241,7 @@ export default function WorldMap({ fill, onSelect, scratch, onScratch, showSubna
         <div className="flex justify-end gap-1 p-2 sm:absolute sm:right-2 sm:bottom-2 sm:flex-col sm:p-0" aria-label="Map zoom">
           <button type="button" className="btn btn-quiet bg-card h-11 w-11 p-0 text-xl" onClick={() => zoomBy(1.6)} aria-label="Zoom in">+</button>
           <button type="button" className="btn btn-quiet bg-card h-11 w-11 p-0 text-xl" onClick={() => zoomBy(1 / 1.6)} aria-label="Zoom out">−</button>
-          <button type="button" className="btn btn-quiet bg-card h-11 w-11 p-0 text-xs" onClick={reset} aria-label="Reset zoom">Fit</button>
+          <button type="button" className="btn btn-quiet bg-card h-11 w-11 p-0 text-xs" onClick={reset} aria-label="Fit map (reset zoom)">Fit</button>
         </div>
       )}
     </div>

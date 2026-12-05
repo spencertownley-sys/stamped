@@ -48,9 +48,15 @@ function Counter() {
   const entries = useStore((s) => s.entries);
   const n = hydrated ? totals(entries).countries : 0;
   return (
-    <Link href="/stats" className="stamp-text flex items-baseline gap-1 rounded-md border-2 border-visited px-2 py-0.5 text-visited" aria-label={`${n} of ${COUNTRY_TOTAL} countries visited`}>
+    <Link href="/stats" className="stamp-text flex items-baseline gap-1 rounded-md border-2 border-visited px-2 py-0.5 text-visited">
+      {/* Named by its content, so the visible number starts the accessible name (WCAG 2.5.3). */}
       <span className="tnum text-lg">{hydrated ? n : "–"}</span>
-      <span className="text-xs">/ {COUNTRY_TOTAL}</span>
+      <span className="text-xs">
+        <span aria-hidden>/ </span>
+        <span className="sr-only"> of </span>
+        {COUNTRY_TOTAL}
+        <span className="sr-only"> countries visited</span>
+      </span>
     </Link>
   );
 }
