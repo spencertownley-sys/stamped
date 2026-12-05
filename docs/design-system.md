@@ -21,7 +21,7 @@ Dark values apply automatically under `prefers-color-scheme: dark`. There is no 
 | `--lived` | `text-lived`, `bg-lived` | `#1f5f45` | `#3fae7f` | Lived there status, good months, goal progress, correct quiz answer |
 | `--want` | `text-want`, `border-want` | `#2457a6` | `#6b9ae8` | Want to go status, text links |
 | `--violet` | `text-violet` | `#6a3d9a` | `#a57be0` | Compare: places you have both been; one stamp ink |
-| `--gold` | `text-gold`, `border-gold` | `#8a6410` | `#d9ab3c` | Stars, badges, highlights, current year in timeline, food progress |
+| `--gold` | `text-gold`, `border-gold` | `#825e0f` | `#d9ab3c` | Stars, badges, highlights, current year in timeline, food progress |
 | `--focus` | (variable only) | `#f2b705` | `#f2b705` (not overridden) | Still defined but no longer used; the focus outline now uses `--want` |
 | `--cover` | `bg-cover` | `#5b1a24` | `#3a1118` | Passport cover, app icon background, manifest theme colour |
 | `--on-accent` | `text-on-accent` | `#ffffff` | `#12151f` | Text on solid status colours (active status buttons, primary buttons, good-month cells) |
@@ -156,4 +156,4 @@ Use `.tnum` (tabular numbers) for counts that change.
 - Never use colour alone for status: want-to-go uses stripes on the flat map, a dashed outline on stamps, and every status button has a text label and a check mark when active. The globe and share image use opacity rather than a pattern (see [accessibility](accessibility.md)).
 - Keep interactive targets at least 44 by 44px. `.btn`, `.field`, status buttons, stars, map toolbar labels and trip stop controls all are; small chips (about 32 to 36px tall) are the remaining exception, listed in [accessibility](accessibility.md).
 - The focus outline is 3px `--want` blue with a 2px offset: about 6.2:1 against light paper (6.9:1 on cards) and 6.4:1 against dark paper (5.6:1 on cards). Check new components in both themes.
-- Light `--gold` (`#8a6410`) is 4.8:1 on paper and 5.3:1 on cards, but only 4.2:1 on `--paper-2`, so avoid small gold text on `paper-2` backgrounds (the "Earned" badge label is one such case). Dark gold is 8.5:1 on paper.
+- Light `--gold` (`#825e0f`) is 5.2:1 on paper, 5.8:1 on cards and 4.7:1 on `--paper-2`, so small gold text passes AA on all three. Dark gold is 8.5:1 on paper.

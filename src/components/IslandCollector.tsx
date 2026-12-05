@@ -43,13 +43,14 @@ export default function IslandCollector() {
                 const got = g.been.includes(id);
                 return (
                   <li key={id}>
-                    <button type="button" onClick={() => open(id)} className={`grid w-full place-items-center rounded-lg p-1 text-center ${got ? "" : "opacity-60 grayscale"}`} aria-label={`${p.name}${got ? ", collected" : ", not yet"}`}>
+                    <button type="button" onClick={() => open(id)} className="grid w-full place-items-center rounded-lg p-1 text-center" aria-label={`${p.name}${got ? ", collected" : ", not yet"}`}>
                       {got ? (
                         <Stamp place={p} entry={entries[id]} size={84} />
                       ) : (
-                        <span className="grid h-[84px] w-[84px] place-items-center rounded-full border-2 border-dashed border-line text-3xl">{p.flag}</span>
+                        <span className="grid h-[84px] w-[84px] place-items-center rounded-full border-2 border-dashed border-line text-3xl opacity-60 grayscale">{p.flag}</span>
                       )}
-                      <span className="mt-1 text-xs font-medium">{p.name}</span>
+                      {/* Dimmed with ink-2 rather than opacity so the name keeps 4.5:1 contrast. */}
+                      <span className={`mt-1 text-xs font-medium ${got ? "" : "text-ink-2"}`}>{p.name}</span>
                     </button>
                   </li>
                 );
