@@ -1,0 +1,36 @@
+name: Keep database awake
+
+# Supabase pauses free projects after about a week without database activity, which breaks sign-in
+# and sync on the live site. This runs a tiny read-only query every 3 days so that never happens.
+# It uses the same public URL and publishable key the site ships (src/lib/sync.ts); row-level
+# security means it can read nothing private. A failed run emails the repository owner.
+
+on:
+  schedule:
+    - cron: "17 9 */3 * *" # 09:17 UTC on every third day
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      SUPABASE_URL: https://ftrigzikwmmpvywqirky.supabase.co
+      SUPABASE_PUBLISHABLE_KEY: sb_publishable_LCdqHkBp39G8gBTGoAB8QQ_JdUZ7QvP
+    steps:
+      - name: Run a read-only database query
+        run: |
+          # public_travel_record runs a real SQL query; an unknown username returns [].
+          status=$(curl -sS -o response.json -w "%{http_code}" \
+            --retry 4 --retry-delay 30 --retry-all-errors \
+            -X POST "$SUPABASE_URL/rest/v1/rpc/public_travel_record" \
+            -H "apikey: $SUPABASE_PUBLISHABLE_KEY" \
+            -H "Content-Type: application/json" \
+            -d '{"p_username":"keepalive_check"}')
+          echo "HTTP $status: $(cat response.json)"
+          if [ "$status" != "200" ]; then
+            echo "::error::Supabase did not answer (HTTP $status). If the project is paused, restore it in the Supabase dashboard."
+            exit 1
+          fi

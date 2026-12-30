@@ -50,6 +50,12 @@ Run the browser suite against the live site: `E2E_BASE_URL=https://stamped-murex
 - **How it is switched on:** the project URL and publishable key are built into `src/lib/sync.ts` and used only on `stamped-murex.vercel.app` (`supabaseConfig(host)`), so local development, previews and forks stay guest-only. Both values are public by design; row-level security protects the data. `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` override them on any host.
 - **Verified 2026-12-01** with a temporary test account (since deleted): sign-in, push and pull of a record, profile save, writing another person's profile refused, public profile returns statuses only, anonymous table reads refused, "Delete account data" removes both rows.
 
+### Keeping the database awake
+
+Supabase pauses free projects after about a week without database activity; it happened once (restored on 2026-12-30), and while paused, sign-in and sync fail on the live site. `.github/workflows/keep-database-awake.yml` runs a read-only query (`public_travel_record` for a username that does not exist) every third day at 09:17 UTC, using the public URL and publishable key. A failed run emails the repository owner; run it by hand from the Actions tab ("Keep database awake" → Run workflow).
+
+GitHub turns off scheduled workflows in a repository with no commits for 60 days, and emails the owner first. Re-enable it from the Actions tab, or move to Supabase Pro, which does not pause.
+
 ### Owner steps in the Supabase dashboard
 
 These cannot be done from the build environment:
